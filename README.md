@@ -1,122 +1,103 @@
----
-kind: tool
-engine: three.js
----
+# 모션 랩 (Motion Lab) — 한국어판
 
-# Motion Lab
+AI 영상과 3D 리그를 나란히 놓고 비교하는 브라우저 도구입니다. 40개의 동작 스터디, 11명의 플레이 가능한 캐릭터, 새 영상을 두 인간 리그에 맞추는 파이썬 도구가 들어 있습니다.
 
-Compare AI video with animated 3D rigs, inspect the joints from any angle and export the motion to Blender or Three.js. Motion Lab includes 40 matched performances, 11 playable characters and local Python tools for fitting new video to two human rigs.
+- 배포: https://sigco3111.github.io/motion-lab-ko/
+- 원작: [blendi / Motion Lab](https://patch.gg/blendi/motion-lab) (코드 MIT, 캐릭터 아트는 별도 조건)
+- 이 저장소는 원작 소스 v1.0.0(커밋 `7fc0425`)을 한국어로 옮긴 비공식 한국어판입니다.
 
-![One pose on Sirocco’s dragon rig, with the surface on the left and the moving skeleton on the right](shots/cover.jpg)
+![첫 화면 — 왼쪽 원본 영상, 오른쪽 3D 리그](docs/01-main.png)
 
-## Try the demo
+## 무엇을 하는 도구인가
 
-Start with **Wing bones** on Patch. The dragon freezes at frame 78. Drag the right pane to turn the rig while the original camera stays put. Double-click to restore the matched view. Turn off **Skeleton** and choose **Play** to fly the same character.
+한 동작을 두 화면으로 보여 줍니다. 왼쪽은 Kling 4.5 또는 Seedance 2.6으로 만든 참조 영상, 오른쪽은 같은 순간의 스킨드 3D 메시입니다. 영상에는 없는 시점으로 돌려 볼 수 있어서, AI 영상이 실제로 어떤 자세를 취했는지 확인할 수 있습니다.
 
-| Preset | What to try |
-| --- | --- |
-| Wing bones | Follow the joints out to the wing tips. Press J in Play to breathe fire and Space to take off. |
-| Finger motion | Watch a gloved hand close and then extend two fingers at half speed. |
-| Spider jump | Turn the camera to separate legs that overlap in the video. |
-| Play wall flip | Watch Haze rebound from the wall. Press P to repeat the move or I to try the twisting flip. |
+- **동작 40개**: 시로코(드래곤), 비질(기사), 헤이즈, 미라, 애시, 볼트, 보티브, 벨 위도우, 알타이, 칼데라, 녹턴.
+- **게임 동작 25개**는 아레나에서 직접 조작할 수 있습니다. 나머지 15개는 리그 스터디로, 3D로만 재생됩니다.
+- **비교 모드 4가지**: 분할, 겹치기(3D를 영상 위에 반투명 합성), 와이프(경계선 드래그), 3D 단독.
+- **차이 모드**: 두 이미지의 절대 차이를 계산해 일치하는 픽셀을 검게 표시합니다.
+- **점수**: 원본 카메라에서 실루엣 IoU와 윤곽 오차를 프레임별로 보여 줍니다.
+- **리그 받기**: 매칭 테이크(GL B), 게임 리그(GL B), 모션 메타데이터, 접지 마커, 시그니처 동작을 내려받습니다.
+- **로컬 파이썬 도구**: 새 인간 영상을 두 리그에 맞추는 스크립트가 `fit/`에 있습니다.
 
-- **Side by side** keeps the two performances on one clock. A common crop follows some wide shots. The clip on the left comes from Kling 4.5 or Seedance 2.6. The right pane renders a skinned mesh in WebGL.
-- **Free camera** uses the surface of the animated mesh to frame the body during a turn. Zoom and pan still work. Double-click to restore the original reference framing. If a shot shows two cameras together, select a single view to orbit.
-- **Overlay**, **Wipe** and **Difference** reveal timing, silhouette, material and lighting changes. Difference includes every visible pixel, including backgrounds.
-- **Source camera** switches between two recorded views on 11 of the 40 performances. Each pair depicts one generated performance. The geometry uses one pose per instant. Other takes have a single source camera.
-- **Play** opens the arena for 25 of the 40 takes. The other 15 are in **Rig studies**. For these, Play runs the moving rig by itself and you can orbit with the mouse. Click the scene for keyboard focus. Use WASD to move, Shift for speed and the mouse to orbit. Try J for fire and Space to take off or land as Sirocco, K for Vigil’s overhead strike or U for Haze’s one-handed balance. The HUD shows the current bindings. Z freezes motion, X reveals the rig and C opens the cast. Touch controls are available.
+## 한국어판에서 바뀐 점
 
-The browser downloads one performance or arena at a time. A clean start requires a current WebGL 2 browser with MP4/H.264 playback and gzip stream support. Heavy meshes and shape keys can cost hundreds of megabytes after decompression. Use a desktop for detailed inspection.
+- 화면 문구 전체를 한국어로 옮겼습니다: 상단 바, 비교 모드, 테이크 목록 40개, 재질 6종, 카메라 시점, 점수 설명, 재생 바, 조작법 창, 리그 받기 창, 사용법 창, 아레나 HUD 15페이지.
+- 동작 이름을 한국어로 옮겼습니다. 예: Sirocco · Fire → 시로코 · 화염, Vigil · Toll → 비질 · 종울림, Haze · Storm → 헤이즈 · 폭풍.
+- 구역 이름: The Weir → 둑, The Ossuary → 납골당, Eclipse court → 월식의 뜰, Sparring deck → 격투 갑판, Windway → 바람길, Snow pass → 눈 고개, Floodplain → 범람원.
+- **Noto Sans KR**(400·500·700, SIL OFL)을 저장소에 넣고 폰트 스택에 추가했습니다. 원작 폰트(Instrument Sans, IBM Plex Mono)는 숫자와 라틴 문자에 그대로 쓰입니다.
+- 아레나의 동작 버튼은 GLB 안의 애니메이션 클립 이름을 그대로 표시하던 자리입니다. 클립 이름은 조회 키로 유지하고 화면 라벨만 한글로 바꿨습니다(예: Fire → 화염). 내보낸 GLB의 클립 이름은 원작과 같은 영어입니다.
+- 캐릭터 고유명(Sirocco, Vigil, Haze 등)과 아레나 이름 Skyhook은 원작 표기를 유지했습니다.
 
-## Run the source
+## 쓰는 법
 
-The archive contains the prepared data and runnable browser code. Use Node 20 or later. Serving, exporting and the basic tests need no package install, network or API key.
+1. 상단 왼쪽의 테이크 이름을 눌러 목록을 엽니다. 검색창에 캐릭터나 동작 이름을 넣거나, 소스(Kling 4.5 / Seedance 2.6)로 걸러 볼 수 있습니다.
+2. 비교 모드는 `1`~`4` 키로 바꿉니다. `V`는 두 시점이 있는 테이크에서 카메라를 전환합니다.
+3. 프레임 상자에 숫자를 넣고 Enter를 누르면 그 자세로 이동합니다. `,`와 `.`는 주황색 마커 사이를 이동합니다.
+4. `I`와 `O`로 반복 구간을 잡고 `L`로 반복합니다. `U`는 구간 해제입니다.
+5. `B`는 골격, `G`는 눈금 격자, `M`은 재질, `T`는 턴테이블, `R`은 카메라 초기화입니다.
+6. `Y`는 현재 프레임 링크를 복사합니다. 링크에는 테이크·프레임·시점·모드가 함께 들어갑니다.
+7. 하단의 **리그 받기**로 GLB와 메타데이터를 내려받고, **플레이**로 아레나에 들어갑니다.
+
+![테이크 목록 — 40개 동작과 소스 필터](docs/02-takes.png)
+
+![겹치기 — 3D 리그를 원본 영상 위에 합성](docs/03-overlay.png)
+
+![3D 단독 — 원본 없이 리그만 회전·확대](docs/04-3d.png)
+
+![재질 — 매칭·소프트박스·스튜디오·알베도·클레이·와이어프레임](docs/05-material.png)
+
+![리그 받기 — 매칭 테이크·게임 리그·모션 메타데이터](docs/06-getrig.png)
+
+## 아레나 (플레이)
+
+게임 동작 25개는 아레나에서 직접 움직일 수 있습니다. `WASD` 이동, `Shift` 달리기, `Space` 대시, `J`/`K`/`L` 동작, `Q` 목표물 보기, `X` 리그 보기, `Z` 정지·회전, `C` 캐릭터 전환, `?` 조작법입니다. 캐릭터마다 서식지와 동작이 다릅니다(예: 시로코는 둑에서 불꽃을 뿜고 이륙합니다).
+
+## 직접 실행하기
+
+Node 20 이상이면 됩니다. 설치나 네트워크, API 키가 필요 없습니다.
 
 ```sh
-node serve.cjs
+node serve.cjs          # http://127.0.0.1:4173
+node serve.cjs 5000     # 다른 포트
 ```
 
-Open [the local demo](http://127.0.0.1:4173/). Use `node serve.cjs 5000` to pick another port. A local HTTP server lets the player request byte ranges for video scrubbing. Frame links like [Sirocco at frame 78](http://127.0.0.1:4173/?take=sirocco-fire&frame=78&bones=1) pause on a specific pose. In the standalone version **Get rig** offers the matched take and, where available, the game library separately.
-
-Open the take picker at the top to explore all **40 performances**. Search for [Star’s hand](http://127.0.0.1:4173/?take=star&frame=92&bones=1), [Vesper’s pirouette](http://127.0.0.1:4173/?take=pirouette&frame=78) or [Toki folding its wings](http://127.0.0.1:4173/?take=fold&angle=both&frame=45). The 15 clips labeled **Study only** have matched footage, an animated GLB and a free camera. Their moves have no corresponding arena control.
-
-## What this owns
-
-The hosted demo manages its own canvas, camera, playback clock and input. It shows completed animations. The local Python tools read video and write keyed rigs. You can run the examples with precomputed measurements, or install the optional tracking packages and fit a new human performance. A creature study includes a custom rig and authored motion. The human fitting scripts do not generate a rig for a new species.
-
-## Use it in a game
-
-Run the exporter in the source folder. It writes ordinary binary glTF with embedded textures and refuses to overwrite existing files.
+로컬 HTTP 서버가 필요한 이유는 영상 탐색(바이트 범위 요청) 때문입니다. 파일을 그냥 열면 영상 스크러빙이 동작하지 않습니다.
 
 ```sh
-node export.cjs list
-node export.cjs study sirocco-fire exports
-node export.cjs game Sirocco exports
+node export.cjs list                        # 내보낼 수 있는 테이크 목록
+node export.cjs study sirocco-fire exports  # 타이밍이 담긴 스터디 GLB
+node export.cjs game Sirocco exports        # 17개 동작 컨트롤러 리그
+node check.cjs                              # 매니페스트·에셋·로컬 미디어 서버 검사
+node check.cjs --all                        # 모든 GLB 재구성·구조 검사
 ```
 
-**sirocco-fire-study.glb** gives you the timed performance. **Sirocco.glb** gives you the 17-action controller rig. **Sirocco-gaits.json** carries the extra timing and motion data. The GLBs work on their own in Blender. Toki’s feathers use colored materials. No separate texture pack is needed. Use the animation picker to switch clips. Account for units, rate and root motion when importing into another engine.
+## 기술 상세
 
-In a Three.js project, copy [examples/rig.mjs](examples/rig.mjs) and one exported GLB. Put the GLB in your public asset folder and call the helper with your existing scene.
+- **렌더링**: three.js r170, WebGL 2. 스키닝 메시와 형태 키(morph target)를 그대로 재생하고, 카메라·조명·바닥은 장면별로 보정값을 씁니다.
+- **구조**: `dist/inspector/`가 비교 뷰어(플레이어·스키닝·보정 형상·프레임 제어·스트리밍 에셋), `dist/arena/`가 아레나 번들과 캐릭터 팩, `play/`가 컨트롤러·절차적 애니메이션·머티리얼·아레나 이펙트·합성 음향, `host/`와 `build.cjs`가 두 모드를 잇는 호스트 코드입니다.
+- **스트리밍**: 테이크 하나 또는 아레나 하나씩 내려받습니다. 무거운 메시와 형태 키는 압축을 풀면 수백 MB가 될 수 있어 데스크톱을 권장합니다.
+- **리그**: 게임 리그 GLB에는 이동·전투·시그니처 동작이 들어 있고, 컨트롤러가 재생 속도를 바꾸고 전환을 섞으며 접지점을 보정합니다. 스카프(헤이즈)와 절차적 다리(녹턴·벨 위도우)는 코드가 따로 움직입니다.
+- **점수 계산**: 원본 카메라에서 마스크 교집합/합집합(IoU)과 양방향 최근접 경계 거리(윤곽 오차)를 계산합니다. 웹 압축 전 원본 기준이며, 2D 실루엣만으로는 관절 깊이나 가려진 자세를 판정할 수 없습니다.
+- **파이썬 도구**: `fit/`에 영상에서 관절을 재고 리그에 맞추는 실험 코드가 있습니다. 예제는 저장된 측정값으로 바로 돌아가고, 새 영상을 맞추려면 선택 패키지(NumPy, SciPy, OpenCV, ONNX Runtime 등)를 설치해야 합니다.
+- **번들 크기**: `dist/` 약 728MB(검증관 에셋 382MB + 아레나 팩 337MB). 첫 로드는 테이크 단위로만 받습니다.
 
-```js
-import {addRig} from './rig.mjs'
+## 확인한 것 / 확인하지 못한 것
 
-async function loadDragon(scene) {
-  const dragon = await addRig(scene, '/Sirocco.glb')
-  dragon.play('Idle', {loop: true})
-  return dragon
-}
+확인함(한국어판 작업 중 실제 실행):
+- 분할·겹치기·와이프·3D 모드 전환, 테이크 목록 검색과 소스 필터, 재질 6종 전환, 카메라 시점(일치·측면·뒤·위), 점수 표시와 툴팁, 재생·프레임 이동·반복 구간, 프레임 링크 복사, 리그 받기 창, 사용법 창, 테이크 40개 로딩.
+- 아레나 HUD 문구와 동작 버튼 라벨(텍스트 기준).
 
-// Once loaded, call dragon.update(deltaSeconds) once per frame.
-// dragon.play('Fire') plays the body action once.
-// dragon.seek(78 / 24) pauses the current action at a reference time.
-// dragon.dispose() removes the object and releases its resources.
-```
+확인하지 못함:
+- 아레나 3D 화면의 실제 플레이(제 점검 환경은 소프트웨어 WebGL이라 아레나 장면 캡처가 시간 초과로 끝났습니다). PC의 GPU 브라우저에서 한 번 봐 주세요.
+- 터치 기기, 사파리·파이어폭스.
+- `fit/`의 새 영상 피팅(선택 패키지 설치 필요).
 
-The helper attaches the object to your scene. Your app supplies the camera, lighting and render loop. Keep the mesh and clip together when moving between formats. Preserve shape-key tracks along with the bones. The browser assets use reduced textures and packed corrective shapes.
+## 라이선스와 크레딧
 
-### What travels with each character
+- **코드와 문서**: 원작 blendi의 MIT 라이선스입니다. `LICENSE` 참고. 한국어 번역·폰트 추가분도 같은 MIT 조건으로 배포합니다.
+- **캐릭터와 영상**: 원작 `NOTICES.md`에 따르면 캐릭터는 Kling 4.5와 Seedance 2.6으로 만든 참조 영상과 Meshy 지오메트리로 만든 **AI 생성물**이고, 여기에 원작이 직접 리그·스키닝·포즈·타이밍·형상 보정·실시간 이펙트를 더했습니다. 원작은 이 생성물에 대해 독점권을 주장하지 않으며 제3자 서비스의 권리를 부여하지도 않습니다. 생성·에셋 약관은 별도로 확인해야 합니다. 이 저장소는 그 캐릭터들을 원작 배포본 그대로 포함합니다.
+- **폰트**: Noto Sans KR — SIL Open Font License 1.1(`dist/fonts/NotoSansKR-OFL.txt`). Instrument Sans, IBM Plex Mono는 원작 번들 그대로입니다.
+- **원작 README**: `README.en.md`로 보존했습니다.
 
-| Characters | Game GLB clips | Additional behavior |
-| --- | ---: | --- |
-| Sirocco | 17 | Ground, flight, takeoff, landing and attacks. Use `play/eyrie` for the animated fire jet and illumination. |
-| Vigil | 25 | Locomotion, pivots, guard and sword actions. Trails, impact effects and hit timing live in `play/ossuary`. |
-| Haze, exported as `Ninja` | 21 | The scarf uses its own guide and motion data. See `play/src/silk.js`. |
-| Mira, Ash, Volt | 11 each | Locomotion, combat and a signature action per character. |
-| Votive | 14 | The arena adds a procedural coat and wind. |
-| Altai and Caldera | 13 and 14 | Each has two additional study motions in its separate signature file. |
-| Nocturne and Bell Widow | 1 each | The GLB carries the signature move. The live controller places the eight legs during locomotion. |
-
-There are 139 named game clips across those 11 GLBs, counting shared actions and transitions. Several motions also have a study version. Across the full library, 22 studies use Kling and 18 use Seedance. The 25 playable comparisons use 15 Kling and 10 Seedance clips. Haze is called `Ninja` and Bell Widow is called `Widow` in filenames. The game controllers retime actions, blend in and out and adapt contacts. Use a **study** for the reference timing.
-
-## How we fit the footage
-
-For the human studies we calibrated the image scale and viewpoint, measured landmarks and silhouettes, directed key poses and solved across the sequence with fixed bone lengths. The fit can combine learned joint detections, manual constraints, ground contact, contour distance and local texture features. We then inspected other angles, corrected weights and mesh deformations, and built separate movement and transition logic for play. The creatures use anatomy-specific rigs, pose work and solvers. Hidden limb paths, wing folding and secondary motion required judgment.
-
-[Run the two fitting examples or try your own short human clip](fit/README.md). The supplied examples work with saved measurements. New footage can be measured locally with optional third-party models. The fitting scripts target the two included human templates. The browser demo plays finished studies.
-
-![The side view exposes the error in a convincing front-only fit of Mira’s kick](shots/depth.jpg)
-
-Frame 51 is the largest miss from the withheld camera. Across **all 121 frames**, the front-only fit averages **92.4%** silhouette overlap in front and **63.7%** from the side. Fitting both cameras yields **89.7%** in front and **90.2%** from the side. The second side score uses a camera that guided the solve. This is a comparison on one generated shot. Orthographic prompts can produce inconsistent anatomy and perspective. A high overlap score cannot establish 3D accuracy on its own.
-
-## Project structure
-
-- `dist/inspector/` holds the readable player, calibrated projections, skinning, corrective shapes, frame controls and streamed assets. `viewer/` holds source for the bundled renderer modules.
-- `play/` holds the controllers, procedural animation, materials, camera, arena effects and synthesized audio. `dist/arena/` holds the browser bundles and local packs.
-- `host/` and `build.cjs` connect the two modes, create the standalone controls and describe the Patch block. `dist/` contains all required runtime files. Keep it in source copies.
-- `fit/` contains the exploratory fitting code and data. This distribution omits production work files, raw generation jobs, learned weights and account credentials.
-
-For a host-only change run `node build.cjs`. To rebuild the renderer and controllers from the pinned dependencies use `npm ci`, then `npm run build`. Keep one copy of Three r170 in the scene. `node check.cjs` tests the manifests, assets, local media server and sample exports. `node check.cjs --all` also reconstructs every GLB and checks each file’s structure.
-
-### Preparing camera motion
-
-The reference view keeps its calibrated lens and original edges. The tips of Sirocco’s wings briefly leave the recorded image during takeoff. Rotate the rig to see the rest of the pose. For Vigil’s Toll, the stone hides the buried part of the blade. Wireframe exposes the full geometry.
-
-When the camera turns, the viewer uses the 3D bounds of the current pose and its neighbors to allow room for the next action. To recalculate these after editing a study, install the build dependencies and run `node framing.mjs sirocco-fire`. Omit the ID for the full library. This updates `dist/inspector/clips.js` and the block metadata. The source video, GLBs and recorded lenses remain unchanged. New fits from the Python tools calculate their framing live.
-
-## Credits
-
-Made by blendi. Rehan’s [AnyMove](https://patch.gg/patch/anymove) inspired the animation experiments. Kevin Ngo’s [Nightglass Afterstrike](https://github.com/kevintngo/nightglass-afterstrike) inspired the earlier effects experiment. Motion Lab uses original characters and performances.
-
-See [LICENSE](LICENSE) and [NOTICES.md](NOTICES.md) for licensing and dependencies.
-
+원작: blendi · https://patch.gg/blendi/motion-lab
