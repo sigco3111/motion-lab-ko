@@ -1,0 +1,96 @@
+@font-face{font-family:'Noto KR';src:url(fonts/noto-kr-400.woff2) format('woff2');font-weight:400;font-display:swap}@font-face{font-family:'Noto KR';src:url(fonts/noto-kr-500.woff2) format('woff2');font-weight:500;font-display:swap}@font-face{font-family:'Noto KR';src:url(fonts/noto-kr-700.woff2) format('woff2');font-weight:700;font-display:swap}
+/* Only the embedded comparison. Patch supplies playback and camera controls. */
+body.stage-only{display:block;padding:0;margin:0;background:#101116}
+.stage-only>header,.stage-only>footer,.stage-only .context,.stage-only .bottomLine,.stage-only #takes{display:none!important}
+.stage-only>main{display:block;width:100%;height:100%;margin:0;padding:0}
+.stage-only #workspace{width:100%;height:100%;gap:0;overflow:hidden;background:#101116}
+.stage-only .pane{border-radius:0}
+.stage-only #progress{font:550 clamp(13px,1.4vw,20px) Instrument,'Noto KR',sans-serif;border-radius:0}
+.stage-only[data-difference=true] #workspace{background:#000}
+
+/* The film uses 53 px Instrument Sans at the top of each 960 px square.
+   Leave this space outside the optical window even while zooming. */
+.stage-only[data-mode=split] #workspace{
+ --title:max(13px,min(2.76042vw,5.52083vh));
+ --headroom:calc(2.03 * var(--title));
+ grid-template-columns:1fr 1fr;
+ grid-template-rows:100%
+}
+.stage-only[data-mode=split] .pane{
+ margin-top:var(--headroom);
+ overflow:visible;
+ isolation:isolate;
+ background:transparent
+}
+.stage-only[data-mode=split] .pane::before{
+ content:"";
+ position:absolute;
+ inset:calc(-1 * var(--headroom)) 0 0;
+ z-index:-1;
+ background:var(--studio,#101116);
+ pointer-events:none
+}
+.stage-only[data-mode=split] .pane::after{
+ content:"AI video";
+ position:absolute;
+ inset:calc(-1 * var(--headroom)) 0 auto;
+ height:var(--headroom);
+ display:grid;
+ place-items:center;
+ transform:translateY(.09em);
+ font:632 var(--title)/1 Instrument,'Noto KR',system-ui,sans-serif;
+ color:var(--title-ink,#0d1017);
+ white-space:nowrap;
+ pointer-events:none
+}
+.stage-only[data-mode=split] #modelPane::after{content:"3D animation"}
+.stage-only[data-mode=split] #workspace::after{
+ content:"";
+ position:absolute;
+ top:0;bottom:0;left:50%;
+ width:clamp(1px,.1042vw,2px);
+ transform:translateX(-50%);
+ background:#0d101742;
+ z-index:1;
+ pointer-events:none
+}
+@media(max-aspect-ratio:93/100){
+ .stage-only[data-mode=split] #workspace{
+  --title:max(14px,min(5.52083vw,2.76042vh));
+  grid-template-columns:100%;
+  grid-template-rows:1fr 1fr
+ }
+ .stage-only[data-mode=split] #workspace::after{
+  inset:50% 0 auto;
+  width:100%;height:1px;
+  transform:translateY(-50%)
+ }
+}
+.stage-only[data-mode=solo] #modelPane,.stage-only:not([data-mode=split]) #videoPane{background:var(--studio,#101116)}
+.stage-only[data-difference=true] #videoPane{background:#000}
+
+/* In a portrait window a single 16:9 take can use the same lateral crop as
+   a comparison. Keep the wipe handle and pointer coordinates in that space. */
+.stage-only:not([data-mode=split]) #workspace{
+ width:var(--aperture,100%);
+ left:50%;
+ transform:translateX(-50%)
+}
+.stage-only[data-mode=wipe] .wipeBar span{top:auto;bottom:7%;width:26px;height:26px}
+.stage-only[data-mode=wipe] .wipeBar span svg{display:none}
+.stage-only[data-mode=wipe] .wipeBar span::after{
+ content:"";
+ width:3px;height:10px;
+ border-inline:1.5px solid #1b1c21
+}
+/* The divider is part of a few original two-camera plates. Keep it out
+   of the single-camera aperture. Show one aligned rule for paired shots. */
+.stage-only[data-cut=left] #referenceCanvas{clip-path:inset(0 0 0 .72%)}
+.stage-only[data-cut=right] #referenceCanvas{clip-path:inset(0 .72% 0 0)}
+.stage-only[data-paired=true]:not([data-overrun=true])[data-stacked=true] .screen::after{
+ inset:50% 0 auto;
+ width:100%;height:2px;
+ transform:translateY(-50%);
+ background:#18212b
+}
+

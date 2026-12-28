@@ -1,0 +1,478 @@
+{
+ "actors": [
+  {
+   "id": "Mira",
+   "name": "Mira",
+   "beast": false,
+   "zone": "격투 갑판",
+   "preview": false,
+   "portrait": "portraits/Mira.jpg"
+  },
+  {
+   "id": "Ninja",
+   "name": "Haze",
+   "beast": false,
+   "zone": "격투 갑판",
+   "preview": false,
+   "portrait": "portraits/Ninja.jpg"
+  },
+  {
+   "id": "Ash",
+   "name": "Ash",
+   "beast": false,
+   "zone": "격투 갑판",
+   "preview": false,
+   "portrait": "portraits/Ash.jpg"
+  },
+  {
+   "id": "Volt",
+   "name": "Volt",
+   "beast": false,
+   "zone": "격투 갑판",
+   "preview": false,
+   "portrait": "portraits/Volt.jpg"
+  },
+  {
+   "id": "Votive",
+   "name": "Votive",
+   "beast": true,
+   "zone": "월식의 뜰",
+   "preview": false,
+   "portrait": "portraits/Votive.jpg"
+  },
+  {
+   "id": "Widow",
+   "name": "Bell Widow",
+   "beast": true,
+   "zone": "월식의 뜰",
+   "preview": false,
+   "portrait": "portraits/Widow.jpg"
+  },
+  {
+   "id": "Altai",
+   "name": "Altai",
+   "beast": true,
+   "zone": "눈 고개",
+   "preview": false,
+   "portrait": "portraits/Altai.jpg"
+  },
+  {
+   "id": "Caldera",
+   "name": "Caldera",
+   "beast": true,
+   "zone": "범람원",
+   "preview": false,
+   "portrait": "portraits/Caldera.jpg"
+  },
+  {
+   "id": "Nocturne",
+   "name": "Nocturne",
+   "beast": true,
+   "zone": "월식의 뜰",
+   "preview": false,
+   "portrait": "portraits/Nocturne.jpg"
+  },
+  {
+   "id": "Vigil",
+   "name": "Vigil",
+   "zone": "납골당",
+   "beast": true,
+   "special": true,
+   "entry": "ossuary/vigil.js",
+   "portrait": "portraits/Vigil.jpg"
+  },
+  {
+   "id": "Sirocco",
+   "name": "Sirocco",
+   "zone": "둑",
+   "beast": true,
+   "special": true,
+   "entry": "eyrie/flight.js",
+   "portrait": "portraits/Sirocco.jpg"
+  }
+ ],
+ "runway": true,
+ "packs": {
+  "port": {
+   "target": {
+    "url": "packs/port-target.bin",
+    "type": "bytes",
+    "size": 1746826
+   },
+   "harbor": {
+    "url": "packs/port-harbor.bin",
+    "type": "bytes",
+    "size": 3993138
+   },
+   "hills": {
+    "url": "packs/port-hills.png",
+    "size": 2975849,
+    "type": "image"
+   },
+   "port": {
+    "url": "packs/port-port.png",
+    "size": 3254937,
+    "type": "image"
+   },
+   "deck": {
+    "url": "packs/port-deck.png",
+    "size": 3118992,
+    "type": "image"
+   }
+  },
+  "reserve": {
+   "reserveAlluvium": {
+    "url": "packs/reserve-reserveAlluvium.jpg",
+    "size": 1104094,
+    "type": "image"
+   },
+   "reserveArcade": {
+    "url": "packs/reserve-reserveArcade.bin",
+    "type": "bytes",
+    "size": 1140957
+   },
+   "reserveAureole": {
+    "url": "packs/reserve-reserveAureole.jpg",
+    "size": 222226,
+    "type": "image"
+   },
+   "reserveBastion": {
+    "url": "packs/reserve-reserveBastion.jpg",
+    "size": 395287,
+    "type": "image"
+   },
+   "reserveKarst": {
+    "url": "packs/reserve-reserveKarst.jpg",
+    "size": 394959,
+    "type": "image"
+   },
+   "reserveKhuiten": {
+    "url": "packs/reserve-reserveKhuiten.jpg",
+    "size": 368100,
+    "type": "image"
+   },
+   "reserveNimbus": {
+    "url": "packs/reserve-reserveNimbus.jpg",
+    "size": 287544,
+    "type": "image"
+   },
+   "reserveNocturne": {
+    "url": "packs/reserve-reserveNocturne.jpg",
+    "size": 168286,
+    "type": "image"
+   },
+   "reservePatagonia": {
+    "url": "packs/reserve-reservePatagonia.jpg",
+    "size": 558694,
+    "type": "image"
+   },
+   "reservePaving": {
+    "url": "packs/reserve-reservePaving.jpg",
+    "size": 495806,
+    "type": "image"
+   },
+   "reserveReliquary": {
+    "url": "packs/reserve-reserveReliquary.bin",
+    "type": "bytes",
+    "size": 996314
+   },
+   "reserveRoraima": {
+    "url": "packs/reserve-reserveRoraima.jpg",
+    "size": 701979,
+    "type": "image"
+   },
+   "reserveSaint": {
+    "url": "packs/reserve-reserveSaint.bin",
+    "type": "bytes",
+    "size": 1836611
+   },
+   "reserveSerac": {
+    "url": "packs/reserve-reserveSerac.jpg",
+    "size": 380086,
+    "type": "image"
+   },
+   "reserveSlate": {
+    "url": "packs/reserve-reserveSlate.jpg",
+    "size": 928971,
+    "type": "image"
+   },
+   "reserveSpur": {
+    "url": "packs/reserve-reserveSpur.bin",
+    "type": "bytes",
+    "size": 1075719
+   },
+   "reserveTussock": {
+    "url": "packs/reserve-reserveTussock.webp",
+    "size": 758534,
+    "type": "image"
+   },
+   "reserveVespers": {
+    "url": "packs/reserve-reserveVespers.jpg",
+    "size": 186892,
+    "type": "image"
+   },
+   "reserveZamites": {
+    "url": "packs/reserve-reserveZamites.webp",
+    "size": 862154,
+    "type": "image"
+   }
+  },
+  "Mira": {
+   "hero": {
+    "url": "packs/Mira-hero.bin",
+    "type": "glb",
+    "size": 19644401
+   },
+   "gaits": {
+    "url": "packs/Mira-gaits.bin",
+    "type": "json",
+    "size": 13948
+   },
+   "anchors": {
+    "url": "packs/Mira-anchors.bin",
+    "type": "json",
+    "size": 1140
+   }
+  },
+  "Ninja": {
+   "hero": {
+    "url": "packs/Ninja-hero.bin",
+    "type": "glb",
+    "size": 58490269
+   },
+   "gaits": {
+    "url": "packs/Ninja-gaits.bin",
+    "type": "json",
+    "size": 14390
+   },
+   "anchors": {
+    "url": "packs/Ninja-anchors.bin",
+    "type": "json",
+    "size": 1866
+   },
+   "silk": {
+    "url": "packs/Ninja-silk.bin",
+    "type": "bytes",
+    "size": 19083850
+   },
+   "guide": {
+    "url": "packs/Ninja-guide.bin",
+    "type": "json",
+    "size": 1533
+   }
+  },
+  "Ash": {
+   "hero": {
+    "url": "packs/Ash-hero.bin",
+    "type": "glb",
+    "size": 12860865
+   },
+   "gaits": {
+    "url": "packs/Ash-gaits.bin",
+    "type": "json",
+    "size": 14311
+   },
+   "anchors": {
+    "url": "packs/Ash-anchors.bin",
+    "type": "json",
+    "size": 1182
+   }
+  },
+  "Volt": {
+   "hero": {
+    "url": "packs/Volt-hero.bin",
+    "type": "glb",
+    "size": 18932305
+   },
+   "gaits": {
+    "url": "packs/Volt-gaits.bin",
+    "type": "json",
+    "size": 14276
+   },
+   "anchors": {
+    "url": "packs/Volt-anchors.bin",
+    "type": "json",
+    "size": 1183
+   }
+  },
+  "Votive": {
+   "hero": {
+    "url": "packs/Votive-hero.bin",
+    "type": "glb",
+    "size": 42640576
+   },
+   "gaits": {
+    "url": "packs/Votive-gaits.bin",
+    "type": "json",
+    "size": 218290
+   }
+  },
+  "Widow": {
+   "hero": {
+    "url": "packs/Widow-hero.bin",
+    "type": "glb",
+    "size": 19701392
+   },
+   "gaits": {
+    "url": "packs/Widow-gaits.bin",
+    "type": "json",
+    "size": 6585
+   }
+  },
+  "Altai": {
+   "hero": {
+    "url": "packs/Altai-hero.bin",
+    "type": "glb",
+    "size": 14490487
+   },
+   "gaits": {
+    "url": "packs/Altai-gaits.bin",
+    "type": "json",
+    "size": 89953
+   },
+   "signature": {
+    "url": "packs/Altai-signature.bin",
+    "type": "bytes",
+    "size": 23065982
+   }
+  },
+  "Caldera": {
+   "hero": {
+    "url": "packs/Caldera-hero.bin",
+    "type": "glb",
+    "size": 17516632
+   },
+   "gaits": {
+    "url": "packs/Caldera-gaits.bin",
+    "type": "json",
+    "size": 73239
+   },
+   "signature": {
+    "url": "packs/Caldera-signature.bin",
+    "type": "bytes",
+    "size": 1176260
+   }
+  },
+  "Nocturne": {
+   "hero": {
+    "url": "packs/Nocturne-hero.bin",
+    "type": "glb",
+    "size": 12806245
+   },
+   "gaits": {
+    "url": "packs/Nocturne-gaits.bin",
+    "type": "json",
+    "size": 5558
+   }
+  },
+  "Vigil": {
+   "hero": {
+    "url": "packs/Vigil-hero.bin",
+    "type": "glb",
+    "size": 19094051
+   },
+   "gaits": {
+    "url": "packs/Vigil-gaits.bin",
+    "type": "json",
+    "size": 881133
+   },
+   "ossuaryVigilant": {
+    "url": "packs/Vigil-ossuaryVigilant.jpg",
+    "size": 240570,
+    "type": "image"
+   },
+   "ossuaryAshes": {
+    "url": "packs/Vigil-ossuaryAshes.jpg",
+    "size": 234341,
+    "type": "image"
+   },
+   "ossuaryIvory": {
+    "url": "packs/Vigil-ossuaryIvory.jpg",
+    "size": 808255,
+    "type": "image"
+   },
+   "ossuaryPall": {
+    "url": "packs/Vigil-ossuaryPall.jpg",
+    "size": 442337,
+    "type": "image"
+   },
+   "ossuarySepulchre": {
+    "url": "packs/Vigil-ossuarySepulchre.jpg",
+    "size": 880376,
+    "type": "image"
+   },
+   "ossuaryHorarium": {
+    "url": "packs/Vigil-ossuaryHorarium.jpg",
+    "size": 743512,
+    "type": "image"
+   },
+   "ossuaryVestment": {
+    "url": "packs/Vigil-ossuaryVestment.jpg",
+    "size": 817168,
+    "type": "image"
+   },
+   "ossuaryVotum": {
+    "url": "packs/Vigil-ossuaryVotum.jpg",
+    "size": 699824,
+    "type": "image"
+   }
+  },
+  "Sirocco": {
+   "hero": {
+    "url": "packs/Sirocco-hero.bin",
+    "type": "glb",
+    "size": 21279221
+   },
+   "gaits": {
+    "url": "packs/Sirocco-gaits.bin",
+    "type": "json",
+    "size": 36906
+   },
+   "eyrieSaffron": {
+    "url": "packs/Sirocco-eyrieSaffron.jpg",
+    "size": 403069,
+    "type": "image"
+   },
+   "eyrieIsobar": {
+    "url": "packs/Sirocco-eyrieIsobar.jpg",
+    "size": 330212,
+    "type": "image"
+   },
+   "eyrieClinker": {
+    "url": "packs/Sirocco-eyrieClinker.jpg",
+    "size": 748557,
+    "type": "image"
+   },
+   "eyrieEscarpment": {
+    "url": "packs/Sirocco-eyrieEscarpment.jpg",
+    "size": 852023,
+    "type": "image"
+   },
+   "eyrieAzimuth": {
+    "url": "packs/Sirocco-eyrieAzimuth.jpg",
+    "size": 755851,
+    "type": "image"
+   },
+   "eyrieCache": {
+    "url": "packs/Sirocco-eyrieCache.jpg",
+    "size": 777415,
+    "type": "image"
+   },
+   "eyrieFumarole": {
+    "url": "packs/Sirocco-eyrieFumarole.jpg",
+    "size": 242009,
+    "type": "image"
+   },
+   "eyrieThaw": {
+    "url": "packs/Sirocco-eyrieThaw.jpg",
+    "size": 313934,
+    "type": "image"
+   },
+   "eyrieAshcloud": {
+    "url": "packs/Sirocco-eyrieAshcloud.jpg",
+    "size": 97768,
+    "type": "image"
+   }
+  }
+ }
+}

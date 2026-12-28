@@ -1,0 +1,174 @@
+{
+  "Mira": {
+    "hero": {
+      "url": "packs/Mira-hero.bin",
+      "type": "glb",
+      "size": 19644401
+    },
+    "gaits": {
+      "url": "packs/Mira-gaits.bin",
+      "type": "json",
+      "size": 13948
+    },
+    "anchors": {
+      "url": "packs/Mira-anchors.bin",
+      "type": "json",
+      "size": 1140
+    }
+  },
+  "Ninja": {
+    "hero": {
+      "url": "packs/Ninja-hero.bin",
+      "type": "glb",
+      "size": 58490269
+    },
+    "gaits": {
+      "url": "packs/Ninja-gaits.bin",
+      "type": "json",
+      "size": 14390
+    },
+    "anchors": {
+      "url": "packs/Ninja-anchors.bin",
+      "type": "json",
+      "size": 1866
+    },
+    "silk": {
+      "url": "packs/Ninja-silk.bin",
+      "type": "bytes",
+      "size": 19083850
+    },
+    "guide": {
+      "url": "packs/Ninja-guide.bin",
+      "type": "json",
+      "size": 1533
+    }
+  },
+  "Ash": {
+    "hero": {
+      "url": "packs/Ash-hero.bin",
+      "type": "glb",
+      "size": 12860865
+    },
+    "gaits": {
+      "url": "packs/Ash-gaits.bin",
+      "type": "json",
+      "size": 14311
+    },
+    "anchors": {
+      "url": "packs/Ash-anchors.bin",
+      "type": "json",
+      "size": 1182
+    }
+  },
+  "Volt": {
+    "hero": {
+      "url": "packs/Volt-hero.bin",
+      "type": "glb",
+      "size": 18932305
+    },
+    "gaits": {
+      "url": "packs/Volt-gaits.bin",
+      "type": "json",
+      "size": 14276
+    },
+    "anchors": {
+      "url": "packs/Volt-anchors.bin",
+      "type": "json",
+      "size": 1183
+    }
+  },
+  "Votive": {
+    "hero": {
+      "url": "packs/Votive-hero.bin",
+      "type": "glb",
+      "size": 42640576
+    },
+    "gaits": {
+      "url": "packs/Votive-gaits.bin",
+      "type": "json",
+      "size": 218290
+    }
+  },
+  "Widow": {
+    "hero": {
+      "url": "packs/Widow-hero.bin",
+      "type": "glb",
+      "size": 19701392
+    },
+    "gaits": {
+      "url": "packs/Widow-gaits.bin",
+      "type": "json",
+      "size": 6585
+    }
+  },
+  "Altai": {
+    "hero": {
+      "url": "packs/Altai-hero.bin",
+      "type": "glb",
+      "size": 14490487
+    },
+    "gaits": {
+      "url": "packs/Altai-gaits.bin",
+      "type": "json",
+      "size": 89953
+    },
+    "signature": {
+      "url": "packs/Altai-signature.bin",
+      "type": "bytes",
+      "size": 23065982
+    }
+  },
+  "Caldera": {
+    "hero": {
+      "url": "packs/Caldera-hero.bin",
+      "type": "glb",
+      "size": 17516632
+    },
+    "gaits": {
+      "url": "packs/Caldera-gaits.bin",
+      "type": "json",
+      "size": 73239
+    },
+    "signature": {
+      "url": "packs/Caldera-signature.bin",
+      "type": "bytes",
+      "size": 1176260
+    }
+  },
+  "Nocturne": {
+    "hero": {
+      "url": "packs/Nocturne-hero.bin",
+      "type": "glb",
+      "size": 12806245
+    },
+    "gaits": {
+      "url": "packs/Nocturne-gaits.bin",
+      "type": "json",
+      "size": 5558
+    }
+  },
+  "Vigil": {
+    "hero": {
+      "url": "packs/Vigil-hero.bin",
+      "type": "glb",
+      "size": 19094051
+    },
+    "gaits": {
+      "url": "packs/Vigil-gaits.bin",
+      "type": "json",
+      "size": 881133
+    }
+  },
+  "Sirocco": {
+    "hero": {
+      "url": "packs/Sirocco-hero.bin",
+      "type": "glb",
+      "size": 21279221
+    },
+    "gaits": {
+      "url": "packs/Sirocco-gaits.bin",
+      "type": "json",
+      "size": 36906
+    }
+  }
+}

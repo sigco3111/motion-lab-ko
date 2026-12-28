@@ -1,0 +1,25 @@
+The Motion Lab viewer bundles these local dependencies.
+
+Three.js 0.170.0
+Copyright © 2010–2024 three.js authors
+See THREE-LICENSE.txt for the MIT license.
+The bundle includes GLTFLoader, RoomEnvironment, RectAreaLightUniformsLib
+and RectAreaLightTexturesLib from https://github.com/mrdoob/three.js.
+Local modification in WebGLMorphtargets releases the temporary CPU-side
+array texture data after upload. See rebuild.cjs in the source.
+
+The rectangular-light approximation tables included in Three.js credit
+“Real-Time Polygonal-Light Shading with Linearly Transformed Cosines”
+by Eric Heitz, Jonathan Dupuy, Stephen Hill and David Neubelt.
+The upstream table source is https://github.com/selfshadow/ltc_code.
+
+Instrument Sans
+Copyright 2022 The Instrument Sans Project Authors
+See InstrumentSans-OFL.txt for the SIL Open Font License.
+
+IBM Plex Mono
+Copyright © 2017 IBM Corp. with Reserved Font Name "Plex"
+See PlexMono-OFL.txt for the SIL Open Font License.
+
+This notice covers the bundled viewer dependencies. Imported footage,
+models, texture maps and animation data have their own rights and credits.

@@ -1,0 +1,20 @@
+{
+  "name": "motion-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Compare animation against a generated clip, export the rig and play it.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node serve.cjs",
+    "build": "node rebuild.cjs",
+    "test": "node check.cjs"
+  },
+  "devDependencies": {
+    "three": "0.170.0",
+    "esbuild": "0.25.5"
+  }
+}
+

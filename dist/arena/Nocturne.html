@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="ko" data-actor="Nocturne">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<title>Nocturne · 월식의 뜰 · Skyhook</title>
+<link rel="stylesheet" href="main.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Ccircle cx='24' cy='24' r='22' fill='%23152331'/%3E%3Cpath fill='%23f6bf63' d='M24 3l4 15 15-5-12 11 10 12-14-6-3 15-4-15-14 6 11-12L4 13l16 5z'/%3E%3C/svg%3E">
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0" aria-hidden="true"><defs>
+<symbol id="crest" viewBox="0 0 76 54"><path fill="currentColor" d="M38 0l3 19h-6zM20 6l12 13-4 2zm36 0L44 19l4 2zM6 14l19 9-3 4zm64 0L51 23l3 4zM0 22q7 5 20 7l9 1a9 9 0 0 1 18 0l9-1q12-2 20-7-2 7-13 10l-14 3-7 6-4 13-4-13-7-6-14-3Q2 30 0 22zm38 11-4 2 4 5 4-5zM8 33l17 4 6 7-14-5zm60 0-17 4-6 7 14-5z" fill-rule="evenodd"/></symbol>
+<symbol id="soundOff" viewBox="0 0 24 24"><path d="M11 4 5.5 9H2v6h3.5l5.5 5zM16 9l6 6m0-6-6 6"/></symbol>
+<symbol id="soundOn" viewBox="0 0 24 24"><path d="M11 4 5.5 9H2v6h3.5l5.5 5zM15.5 8.5q4 3.5 0 7M18.5 5q7 7 0 14"/></symbol>
+<symbol id="crosshair" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2"/><path d="M12 1v5m11 6h-5m-6 11v-5M1 12h5"/></symbol>
+<symbol id="x" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+<symbol id="bones" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2.1"/><path d="M12 6.3v8.2M6.5 20.5 12 14.5l5.5 6M3 13l4-4 5 1 5-1 4 4"/><circle cx="12" cy="10" r="1.5"/></symbol>
+<symbol id="still" viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="3.5"/></symbol>
+<symbol id="proceed" viewBox="0 0 24 24"><path d="M6 4 19 12 6 20Z" fill="currentColor"/></symbol>
+<symbol id="question" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M8.8 9a3.3 3.3 0 1 1 4.7 2.8Q12 12.6 12 14.1M12 17v.15"/></symbol>
+<symbol id="full" viewBox="0 0 24 24"><path d="M3 9V4h5m8 0h5v5M3 15v5h5m8 0h5v-5"/></symbol>
+<symbol id="restart" viewBox="0 0 24 24"><path d="M4 11a8.1 8.1 0 1 1 2 7M4 4v7h7"/></symbol>
+</defs></svg>
+<main id="game">
+<canvas id="board" tabindex="0" aria-label="격투 갑판. WASD로 이동하고 J는 잽, K는 높은차기, L은 회전차기입니다. 물음표를 누르면 조작법이 나옵니다."></canvas>
+<div id="hud">
+<header>
+<div class="mark"><svg class="sun" viewBox="0 0 76 54"><use href="#crest"/></svg><div><h1>Skyhook</h1><span id="location">격투 갑판</span></div><button id="switcher" title="캐릭터나 코스 바꾸기 (C)" aria-haspopup="dialog"><span>Mira</span><svg viewBox="0 0 20 20"><path d="M5 8l5 5 5-5"/></svg></button></div>
+<div class="tools">
+<button id="aim" title="목표물 보기 (Q)" aria-label="목표물 보기" aria-pressed="true"><svg><use href="#crosshair"/></svg></button>
+<button id="rigMode" title="리그 보기 (X)" aria-label="리그 보기" aria-pressed="false"><svg><use href="#bones"/></svg></button>
+<button id="hold" title="정지하고 회전 (Z)" aria-label="정지하고 회전" aria-pressed="false"><svg><use href="#still"/></svg></button>
+<button id="sound" title="소리 (M)" aria-label="소리" aria-pressed="false"><svg><use href="#soundOff"/></svg></button>
+<button id="restartBtn" title="초기화 (R)" aria-label="초기화"><svg><use href="#restart"/></svg></button>
+<button id="show" title="조작법 (?)" aria-label="조작법"><svg><use href="#question"/></svg></button>
+<button id="fullscreen" title="전체 화면 (F)" aria-label="전체 화면"><svg><use href="#full"/></svg></button>
+</div>
+</header>
+<div id="readout" aria-live="polite"></div>
+<div id="hit"><b></b><span></span></div>
+<div hidden id="clock"><b>0 m</b><span>0.00 s</span></div>
+<div id="slow">¼ 속도</div>
+<div class="movePad" id="stick"><i></i></div>
+<nav id="actions">
+<span class="hudgroup move"><kbd>WASD</kbd> 이동</span><span class="hudgroup move"><kbd>Shift</kbd> 달리기</span>
+<b class="rule"></b>
+<button data-action="jab"><kbd>J</kbd>잽</button>
+<button data-action="kick"><kbd>K</kbd>높은차기</button>
+<button data-action="spin"><kbd>L</kbd>회전차기</button>
+<button data-action="dodge"><kbd>Space</kbd>대시</button>
+</nav>
+</div>
+<dialog id="selectActor" aria-labelledby="chooseTitle">
+<div class="bar"><span id="chooseTitle">캐릭터 선택</span><button id="closeChooser" aria-label="닫기"><svg><use href="#x"/></svg></button></div>
+<div class="routes" id="routes"><button id="train">격투 갑판</button><button id="race">바람길 <small>90 m</small></button></div>
+<div id="portraits"></div>
+<p class="tip">숫자 키를 누르거나 초상화를 클릭해 고르세요. 생물마다 서식지가 다릅니다.</p>
+</dialog>
+<dialog id="help">
+<div class="bar"><span><svg class="sun" viewBox="0 0 76 54"><use href="#crest"/></svg> 훈련 조작법</span><button id="hide" aria-label="닫기"><svg><use href="#x"/></svg></button></div>
+<p>발판에 닿을 만큼 다가가세요. 타이밍에 맞춰 치면 연속 동작이 쌓입니다. 어떤 동작 중에도 카메라를 회전할 수 있습니다.</p>
+<div class="keys">
+<dl>
+<div><dt>이동</dt><dd>WASD <i>또는</i> 방향키</dd></div>
+<div><dt>달리기</dt><dd>Shift</dd></div>
+<div><dt>빠른 발놀림</dt><dd>Space</dd></div>
+<div><dt>잽, 스트레이트, 마무리</dt><dd>J × 3</dd></div>
+<div><dt>옆차기</dt><dd>K</dd></div>
+<div><dt>회전차기</dt><dd>L</dd></div>
+<div><dt>목표물 보기</dt><dd>Q</dd></div>
+</dl>
+<dl>
+<div><dt>회전 / 확대</dt><dd>드래그 / 스크롤</dd></div>
+<div><dt>골격 보기</dt><dd>X</dd></div>
+<div><dt>정지하고 회전</dt><dd>Z</dd></div>
+<div><dt>슬로 모션</dt><dd>T</dd></div>
+<div><dt>초기화</dt><dd>R</dd></div>
+<div><dt>화면 숨기기</dt><dd>H</dd></div>
+<div><dt>소리</dt><dd>M</dd></div>
+<div><dt>전체 화면</dt><dd>F</dd></div>
+<div><dt>일시정지 / 재개</dt><dd>Esc</dd></div>
+</dl>
+</div>
+<div class="settings">
+<label>화면 구성 <select id="camera"><option value="duel">격투</option><option value="chase">미라 따라가기</option><option value="free">넓게</option></select></label>
+<label>품질 <select id="quality"><option value="auto">자동</option><option value="high">높음</option><option value="low">가볍게</option></select></label>
+</div>
+<div class="settings checks">
+<label><input type="checkbox" id="dummy" checked> 격투 표적</label>
+<label><input type="checkbox" id="vfx" checked> 타격 이펙트</label>
+</div>
+<button id="resume">갑판으로 돌아가기</button>
+</dialog>
+<div id="loading"><svg class="sun" viewBox="0 0 76 54"><use href="#crest"/></svg><h1>Skyhook</h1><div id="meter"><i></i></div><small>갑판 여는 중</small></div>
+</main>
+<script src="cargo.js"></script><script src="skyhook.js"></script>
+
+<script>
+/* 한국어판: 클립 이름은 키로 그대로 두고, 화면에 보이는 라벨만 한글로 바꾼다. */
+(()=>{
+ const KO={Fire:'화염',Flare:'불꽃',Roar:'포효',Launch:'도약',Crown:'왕관',Takeoff:'이륙',Land:'착륙',Fly:'비행',
+  Toll:'종울림',Eclipse:'월식',Requiem:'진혼곡',Storm:'폭풍',Twist:'비틀기',Lotus:'연꽃',Dawn:'새벽',Bank:'선회',
+  Vault:'넘기',Seal:'봉인',Anvil:'모루',Combo:'연속기',Kick:'차기','High kick':'높은차기',Spin:'회전차기',
+  'Spin kick':'회전차기',Slip:'흘리기',Crescent:'초승달',Leap:'도약',Prowl:'어슬렁',Bellow:'포효',Signature:'시그니처',
+  Box:'잽',Jab:'잽',Dash:'대시',Dodge:'회피',Run:'달리기',Walk:'걷기',Jump:'점프',Dive:'급강하',Climb:'오르기',
+  Idle:'대기',Pounce:'덮치기',Sweep:'쓸기',Arc:'호',Fan:'부채',Fold:'날개접기',Rise:'일어서기',Float:'부유',
+  Adagio:'아다지오',Pirouette:'피루엣','Play bow':'놀이 인사',Victory:'승리','Back tuck':'뒤공중돌기',
+  'Jab & cross':'잽·스트레이트','Spinning kick':'회전차기','Head strike':'머리 타격','Body strike':'몸통 타격',
+  'beacons lit':'비콘 점등','Opening the deck':'갑판 여는 중','Preparing the deck':'갑판 준비 중',
+  'Setting the lights':'조명 맞추는 중','Opening the habitat':'서식지 여는 중','Freeze and orbit':'정지하고 회전',
+  'Resume (Z)':'재개 (Z)','Follow / orbit':'따라가기 / 회전','Follow / trackside':'따라가기 / 트랙 옆','Wide':'넓게',
+  'Follow Mira':'미라 따라가기','Sparring':'격투','Adaptive':'자동','High':'높음','Light':'가볍게',
+  'Sparring target':'격투 표적','Hit effects':'타격 이펙트','Return to deck':'갑판으로 돌아가기','THE WEIR':'둑','SPARRING DECK':'격투 갑판','THE OSSUARY':'납골당','ECLIPSE COURT':'월식의 뜰','SNOW PASS':'눈 고개','FLOODPLAIN':'범람원','WINDWAY':'바람길','CRESCENT':'크레센트'}}
+ const SKIP=new Set(['SCRIPT','STYLE'])
+ function swap(node){
+  const raw=node.nodeValue, text=raw.trim()
+  if(!text||!KO[text])return
+  node.nodeValue=raw.replace(text,KO[text])
+ }
+ function walk(root){
+  if(!root)return
+  const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,null)
+  const hits=[]
+  while(w.nextNode()){const n=w.currentNode;if(!SKIP.has(n.parentNode?.nodeName))hits.push(n)}
+  hits.forEach(swap)
+ }
+ function start(){
+  const hud=document.getElementById('hud')||document.body
+  walk(hud)
+  const mo=new MutationObserver(list=>{
+   for(const m of list){
+    if(m.type==='characterData')swap(m.target)
+    else for(const n of m.addedNodes)walk(n.nodeType===3?n.parentNode:n)
+   }
+  })
+  mo.observe(hud,{subtree:true,childList:true,characterData:true})
+ }
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start()
+})();
+</script>
+</body>
+</html>

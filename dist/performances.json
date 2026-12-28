@@ -1,0 +1,1137 @@
+[
+  {
+    "id": "sirocco-fire",
+    "name": "Sirocco",
+    "action": "화염",
+    "web": {
+      "shapes": {
+        "file": "assets/sirocco-fire-poses.bin",
+        "size": 1497480,
+        "wire": 797522
+      },
+      "body": {
+        "file": "assets/sirocco-fire-mesh.bin",
+        "size": 12083924,
+        "wire": 6577496
+      },
+      "images": [
+        {
+          "file": "assets/1d6b8c2c1fc65a-2048.jpg",
+          "wire": 2032264
+        },
+        {
+          "file": "assets/108f21aa076436-1536.jpg",
+          "wire": 968852
+        },
+        {
+          "file": "assets/4c119cebc216f2-1536.jpg",
+          "wire": 344824
+        },
+        {
+          "file": "assets/4ed79358e8c560-2048.jpg",
+          "wire": 1733054
+        },
+        {
+          "file": "assets/9a6fefb4e6beee-1536.jpg",
+          "wire": 814693
+        },
+        {
+          "file": "assets/c373c2f9a73517-1536.jpg",
+          "wire": 416201
+        }
+      ]
+    }
+  },
+  {
+    "id": "sirocco-launch",
+    "name": "Sirocco",
+    "action": "도약",
+    "web": {
+      "body": {
+        "file": "assets/sirocco-launch-mesh.bin",
+        "size": 11438476,
+        "wire": 6636913
+      },
+      "images": [
+        {
+          "file": "assets/1d6b8c2c1fc65a-2048.jpg",
+          "wire": 2032264
+        },
+        {
+          "file": "assets/108f21aa076436-1536.jpg",
+          "wire": 968852
+        },
+        {
+          "file": "assets/4c119cebc216f2-1536.jpg",
+          "wire": 344824
+        },
+        {
+          "file": "assets/4ed79358e8c560-2048.jpg",
+          "wire": 1733054
+        },
+        {
+          "file": "assets/9a6fefb4e6beee-1536.jpg",
+          "wire": 814693
+        },
+        {
+          "file": "assets/c373c2f9a73517-1536.jpg",
+          "wire": 416201
+        }
+      ]
+    }
+  },
+  {
+    "id": "vigil-toll",
+    "name": "Vigil",
+    "action": "종울림",
+    "web": {
+      "body": {
+        "file": "assets/vigil-toll-mesh.bin",
+        "size": 15947592,
+        "wire": 9167426
+      },
+      "images": [
+        {
+          "file": "assets/8b3a9ea72215d0-1536.jpg",
+          "wire": 995925
+        },
+        {
+          "file": "assets/678faeef827637-2048.jpg",
+          "wire": 2221402
+        },
+        {
+          "file": "assets/f9ef039a25f64a-1536.jpg",
+          "wire": 707377
+        },
+        {
+          "file": "assets/506d95e6d4d20f-2048.jpg",
+          "wire": 278807
+        },
+        {
+          "file": "assets/3d59dc4d3d0bfa-1536.jpg",
+          "wire": 205249
+        },
+        {
+          "file": "assets/8c8d00398f75ae-1536.jpg",
+          "wire": 186197
+        },
+        {
+          "file": "assets/7a48c5a0dc0606-2048.jpg",
+          "wire": 2208503
+        },
+        {
+          "file": "assets/464ca3b8486b11-1536.jpg",
+          "wire": 735086
+        },
+        {
+          "file": "assets/a398b655eb4e63-1536.jpg",
+          "wire": 264616
+        },
+        {
+          "file": "assets/2aabc88545936b-2048.jpg",
+          "wire": 460463
+        },
+        {
+          "file": "assets/8754ed12dd0d86-1536.jpg",
+          "wire": 346421
+        },
+        {
+          "file": "assets/667c66a382a5df-1536.jpg",
+          "wire": 194840
+        }
+      ]
+    }
+  },
+  {
+    "id": "vigil-eclipse",
+    "name": "Vigil",
+    "action": "월식",
+    "web": {
+      "body": {
+        "file": "assets/vigil-eclipse-mesh.bin",
+        "size": 15947588,
+        "wire": 9167046
+      },
+      "images": [
+        {
+          "file": "assets/8b3a9ea72215d0-1536.jpg",
+          "wire": 995925
+        },
+        {
+          "file": "assets/678faeef827637-2048.jpg",
+          "wire": 2221402
+        },
+        {
+          "file": "assets/f9ef039a25f64a-1536.jpg",
+          "wire": 707377
+        },
+        {
+          "file": "assets/506d95e6d4d20f-2048.jpg",
+          "wire": 278807
+        },
+        {
+          "file": "assets/3d59dc4d3d0bfa-1536.jpg",
+          "wire": 205249
+        },
+        {
+          "file": "assets/8c8d00398f75ae-1536.jpg",
+          "wire": 186197
+        },
+        {
+          "file": "assets/7a48c5a0dc0606-2048.jpg",
+          "wire": 2208503
+        },
+        {
+          "file": "assets/464ca3b8486b11-1536.jpg",
+          "wire": 735086
+        },
+        {
+          "file": "assets/a398b655eb4e63-1536.jpg",
+          "wire": 264616
+        },
+        {
+          "file": "assets/2aabc88545936b-2048.jpg",
+          "wire": 460463
+        },
+        {
+          "file": "assets/8754ed12dd0d86-1536.jpg",
+          "wire": 346421
+        },
+        {
+          "file": "assets/667c66a382a5df-1536.jpg",
+          "wire": 194840
+        }
+      ]
+    }
+  },
+  {
+    "id": "vigil-requiem",
+    "name": "Vigil",
+    "action": "진혼곡",
+    "web": {
+      "body": {
+        "file": "assets/vigil-requiem-mesh.bin",
+        "size": 15947584,
+        "wire": 9157780
+      },
+      "images": [
+        {
+          "file": "assets/8b3a9ea72215d0-1536.jpg",
+          "wire": 995925
+        },
+        {
+          "file": "assets/678faeef827637-2048.jpg",
+          "wire": 2221402
+        },
+        {
+          "file": "assets/f9ef039a25f64a-1536.jpg",
+          "wire": 707377
+        },
+        {
+          "file": "assets/506d95e6d4d20f-2048.jpg",
+          "wire": 278807
+        },
+        {
+          "file": "assets/3d59dc4d3d0bfa-1536.jpg",
+          "wire": 205249
+        },
+        {
+          "file": "assets/8c8d00398f75ae-1536.jpg",
+          "wire": 186197
+        },
+        {
+          "file": "assets/7a48c5a0dc0606-2048.jpg",
+          "wire": 2208503
+        },
+        {
+          "file": "assets/464ca3b8486b11-1536.jpg",
+          "wire": 735086
+        },
+        {
+          "file": "assets/a398b655eb4e63-1536.jpg",
+          "wire": 264616
+        },
+        {
+          "file": "assets/2aabc88545936b-2048.jpg",
+          "wire": 460463
+        },
+        {
+          "file": "assets/8754ed12dd0d86-1536.jpg",
+          "wire": 346421
+        },
+        {
+          "file": "assets/667c66a382a5df-1536.jpg",
+          "wire": 194840
+        }
+      ]
+    }
+  },
+  {
+    "id": "storm",
+    "name": "Haze",
+    "action": "폭풍",
+    "web": {
+      "shapes": {
+        "file": "assets/storm-poses.bin",
+        "size": 22639100,
+        "wire": 8476771
+      },
+      "body": {
+        "file": "assets/storm-mesh.bin",
+        "size": 9265712,
+        "wire": 4805129
+      },
+      "images": [
+        {
+          "file": "assets/def33065e2cc04-2048.jpg",
+          "wire": 1457025
+        },
+        {
+          "file": "assets/a3a77595be18b6-1536.jpg",
+          "wire": 507953
+        },
+        {
+          "file": "assets/2649955ba4c4ea-1536.jpg",
+          "wire": 502036
+        }
+      ]
+    }
+  },
+  {
+    "id": "lotus",
+    "name": "Haze",
+    "action": "연꽃",
+    "web": {
+      "shapes": {
+        "file": "assets/lotus-poses.bin",
+        "size": 16941236,
+        "wire": 6164797
+      },
+      "body": {
+        "file": "assets/lotus-mesh.bin",
+        "size": 9198696,
+        "wire": 4787841
+      },
+      "images": [
+        {
+          "file": "assets/def33065e2cc04-2048.jpg",
+          "wire": 1457025
+        },
+        {
+          "file": "assets/a3a77595be18b6-1536.jpg",
+          "wire": 507953
+        },
+        {
+          "file": "assets/2649955ba4c4ea-1536.jpg",
+          "wire": 502036
+        }
+      ]
+    }
+  },
+  {
+    "id": "twist",
+    "name": "Haze",
+    "action": "비틀기",
+    "web": {
+      "shapes": {
+        "file": "assets/twist-poses.bin",
+        "size": 18843772,
+        "wire": 6802264
+      },
+      "body": {
+        "file": "assets/twist-mesh.bin",
+        "size": 9782176,
+        "wire": 5223857
+      },
+      "images": [
+        {
+          "file": "assets/def33065e2cc04-2048.jpg",
+          "wire": 1457025
+        },
+        {
+          "file": "assets/a3a77595be18b6-1536.jpg",
+          "wire": 507953
+        },
+        {
+          "file": "assets/2649955ba4c4ea-1536.jpg",
+          "wire": 502036
+        }
+      ]
+    }
+  },
+  {
+    "id": "vault",
+    "name": "Haze",
+    "action": "넘기",
+    "web": {
+      "shapes": {
+        "file": "assets/vault-poses.bin",
+        "size": 17178068,
+        "wire": 6092332
+      },
+      "body": {
+        "file": "assets/vault-mesh.bin",
+        "size": 9173748,
+        "wire": 4767231
+      },
+      "images": [
+        {
+          "file": "assets/def33065e2cc04-2048.jpg",
+          "wire": 1457025
+        },
+        {
+          "file": "assets/a3a77595be18b6-1536.jpg",
+          "wire": 507953
+        },
+        {
+          "file": "assets/2649955ba4c4ea-1536.jpg",
+          "wire": 502036
+        }
+      ]
+    }
+  },
+  {
+    "id": "bank",
+    "name": "Haze",
+    "action": "선회",
+    "web": {
+      "shapes": {
+        "file": "assets/bank-poses.bin",
+        "size": 9147692,
+        "wire": 3824030
+      },
+      "body": {
+        "file": "assets/bank-mesh.bin",
+        "size": 9596164,
+        "wire": 5158056
+      },
+      "images": [
+        {
+          "file": "assets/def33065e2cc04-2048.jpg",
+          "wire": 1457025
+        },
+        {
+          "file": "assets/a3a77595be18b6-1536.jpg",
+          "wire": 507953
+        },
+        {
+          "file": "assets/2649955ba4c4ea-1536.jpg",
+          "wire": 502036
+        }
+      ]
+    }
+  },
+  {
+    "id": "dawn",
+    "name": "Haze",
+    "action": "새벽",
+    "web": {
+      "shapes": {
+        "file": "assets/dawn-poses.bin",
+        "size": 7807312,
+        "wire": 3335886
+      },
+      "body": {
+        "file": "assets/dawn-mesh.bin",
+        "size": 10311112,
+        "wire": 5135844
+      },
+      "images": [
+        {
+          "file": "assets/39f869badfb7d6-2048.jpg",
+          "wire": 1458004
+        },
+        {
+          "file": "assets/7fbb0e3be8cb64-1536.jpg",
+          "wire": 510121
+        },
+        {
+          "file": "assets/7f1579286f3977-1536.jpg",
+          "wire": 501511
+        }
+      ]
+    }
+  },
+  {
+    "id": "seal",
+    "name": "Haze",
+    "action": "봉인",
+    "web": {
+      "shapes": {
+        "file": "assets/seal-poses.bin",
+        "size": 12224004,
+        "wire": 4479301
+      },
+      "body": {
+        "file": "assets/seal-mesh.bin",
+        "size": 9158272,
+        "wire": 4742965
+      },
+      "images": [
+        {
+          "file": "assets/def33065e2cc04-2048.jpg",
+          "wire": 1457025
+        },
+        {
+          "file": "assets/a3a77595be18b6-1536.jpg",
+          "wire": 507953
+        },
+        {
+          "file": "assets/2649955ba4c4ea-1536.jpg",
+          "wire": 502036
+        }
+      ]
+    }
+  },
+  {
+    "id": "ash",
+    "name": "Ash",
+    "action": "회전차기",
+    "web": {
+      "shapes": {
+        "file": "assets/ash-poses.bin",
+        "size": 8069416,
+        "wire": 2816372
+      },
+      "body": {
+        "file": "assets/ash-mesh.bin",
+        "size": 3833356,
+        "wire": 2482722
+      },
+      "images": [
+        {
+          "file": "assets/29ef5000ed5088-2048.jpg",
+          "wire": 961668
+        }
+      ]
+    }
+  },
+  {
+    "id": "slip",
+    "name": "Ash",
+    "action": "흘리기",
+    "web": {
+      "shapes": {
+        "file": "assets/slip-poses.bin",
+        "size": 3019880,
+        "wire": 1135911
+      },
+      "body": {
+        "file": "assets/slip-mesh.bin",
+        "size": 3782516,
+        "wire": 2480870
+      },
+      "images": [
+        {
+          "file": "assets/29ef5000ed5088-2048.jpg",
+          "wire": 961668
+        }
+      ]
+    }
+  },
+  {
+    "id": "mira",
+    "name": "Mira",
+    "action": "높이차기",
+    "web": {
+      "shapes": {
+        "file": "assets/mira-poses.bin",
+        "size": 7736800,
+        "wire": 2781620
+      },
+      "body": {
+        "file": "assets/mira-mesh.bin",
+        "size": 4142156,
+        "wire": 2711285
+      },
+      "images": [
+        {
+          "file": "assets/e8f1aad76c4da5-2048.jpg",
+          "wire": 1220025
+        }
+      ]
+    }
+  },
+  {
+    "id": "anvil",
+    "name": "Mira",
+    "action": "모루",
+    "web": {
+      "shapes": {
+        "file": "assets/anvil-poses.bin",
+        "size": 4882020,
+        "wire": 2138025
+      },
+      "body": {
+        "file": "assets/anvil-mesh.bin",
+        "size": 4817564,
+        "wire": 3285430
+      },
+      "images": [
+        {
+          "file": "assets/e8f1aad76c4da5-2048.jpg",
+          "wire": 1220025
+        }
+      ]
+    }
+  },
+  {
+    "id": "combo",
+    "name": "Mira",
+    "action": "연속기",
+    "web": {
+      "shapes": {
+        "file": "assets/combo-poses.bin",
+        "size": 9467528,
+        "wire": 3470418
+      },
+      "body": {
+        "file": "assets/combo-mesh.bin",
+        "size": 4155852,
+        "wire": 2723544
+      },
+      "images": [
+        {
+          "file": "assets/e8f1aad76c4da5-2048.jpg",
+          "wire": 1220025
+        }
+      ]
+    }
+  },
+  {
+    "id": "cyclone",
+    "name": "Volt",
+    "action": "회오리",
+    "web": {
+      "shapes": {
+        "file": "assets/cyclone-poses.bin",
+        "size": 6760716,
+        "wire": 2544858
+      },
+      "body": {
+        "file": "assets/cyclone-mesh.bin",
+        "size": 4155612,
+        "wire": 2706269
+      },
+      "images": [
+        {
+          "file": "assets/b74e36c7eb51d4-2048.jpg",
+          "wire": 1168372
+        }
+      ]
+    }
+  },
+  {
+    "id": "votive-crescent",
+    "name": "Votive",
+    "action": "초승달",
+    "web": {
+      "shapes": {
+        "file": "assets/votive-crescent-poses.bin",
+        "size": 10084840,
+        "wire": 4917750
+      },
+      "body": {
+        "file": "assets/votive-crescent-mesh.bin",
+        "size": 7562544,
+        "wire": 3861281
+      },
+      "images": [
+        {
+          "file": "assets/a267a49ec93f2b-2048.jpg",
+          "wire": 1826588
+        }
+      ],
+      "coat": {
+        "count": 151495,
+        "file": "assets/votive-crescent-coat.bin",
+        "size": 4999353,
+        "wire": 3451552
+      }
+    }
+  },
+  {
+    "id": "altai-leap",
+    "name": "Altai",
+    "action": "뛰어오르기",
+    "web": {
+      "shapes": {
+        "file": "assets/altai-leap-poses.bin",
+        "size": 7322644,
+        "wire": 2993553
+      },
+      "body": {
+        "file": "assets/altai-leap-mesh.bin",
+        "size": 4715700,
+        "wire": 2768937
+      },
+      "images": [
+        {
+          "file": "assets/00c4ff476f8032-2048.jpg",
+          "wire": 1735964
+        }
+      ],
+      "coat": {
+        "count": 377865,
+        "file": "assets/altai-leap-coat.bin",
+        "size": 12469563,
+        "wire": 8172701
+      }
+    }
+  },
+  {
+    "id": "altai-prowl",
+    "name": "Altai",
+    "action": "어슬렁",
+    "web": {
+      "shapes": {
+        "file": "assets/altai-prowl-poses.bin",
+        "size": 5588240,
+        "wire": 2100679
+      },
+      "body": {
+        "file": "assets/altai-prowl-mesh.bin",
+        "size": 4713108,
+        "wire": 2765964
+      },
+      "images": [
+        {
+          "file": "assets/00c4ff476f8032-2048.jpg",
+          "wire": 1735964
+        }
+      ],
+      "coat": {
+        "count": 377865,
+        "file": "assets/altai-prowl-coat.bin",
+        "size": 12469563,
+        "wire": 8172701
+      }
+    }
+  },
+  {
+    "id": "caldera-bellow",
+    "name": "Caldera",
+    "action": "포효",
+    "web": {
+      "body": {
+        "file": "assets/caldera-bellow-mesh.bin",
+        "size": 11799344,
+        "wire": 6682491
+      },
+      "images": [
+        {
+          "file": "assets/a2477ea54ca217-1536.jpg",
+          "wire": 1736316
+        },
+        {
+          "file": "assets/9368aadf9c9e7a-2048.jpg",
+          "wire": 2280989
+        },
+        {
+          "file": "assets/58ced2ee1d82cb-1536.jpg",
+          "wire": 767508
+        }
+      ]
+    }
+  },
+  {
+    "id": "caldera-prowl",
+    "name": "Caldera",
+    "action": "어슬렁",
+    "web": {
+      "body": {
+        "file": "assets/caldera-prowl-mesh.bin",
+        "size": 11811488,
+        "wire": 6682799
+      },
+      "images": [
+        {
+          "file": "assets/a2477ea54ca217-1536.jpg",
+          "wire": 1736316
+        },
+        {
+          "file": "assets/9368aadf9c9e7a-2048.jpg",
+          "wire": 2280989
+        },
+        {
+          "file": "assets/58ced2ee1d82cb-1536.jpg",
+          "wire": 767508
+        }
+      ]
+    }
+  },
+  {
+    "id": "nocturne",
+    "name": "Nocturne",
+    "action": "덮치기",
+    "web": {
+      "body": {
+        "file": "assets/nocturne-mesh.bin",
+        "size": 18469964,
+        "wire": 9104952
+      },
+      "images": [
+        {
+          "file": "assets/9bebd1190ee9ee-2048.jpg",
+          "wire": 581839
+        },
+        {
+          "file": "assets/10f57ca6a6e508-1536.jpg",
+          "wire": 213786
+        },
+        {
+          "file": "assets/b4208a32e2be97-1536.jpg",
+          "wire": 230557
+        },
+        {
+          "file": "assets/2769d7dee90e5f-1536.png",
+          "wire": 731
+        }
+      ]
+    }
+  },
+  {
+    "id": "widow",
+    "name": "The Bell Widow",
+    "action": "종울림",
+    "web": {
+      "body": {
+        "file": "assets/widow-mesh.bin",
+        "size": 24570232,
+        "wire": 11485721
+      },
+      "images": [
+        {
+          "file": "assets/771c6438880f50-2048.jpg",
+          "wire": 2250742
+        },
+        {
+          "file": "assets/44443b5e497557-1536.jpg",
+          "wire": 1035566
+        },
+        {
+          "file": "assets/3a9a6ad103d34b-1536.jpg",
+          "wire": 772580
+        },
+        {
+          "file": "assets/83c6107ec8618b-1536.jpg",
+          "wire": 89497
+        }
+      ]
+    }
+  },
+  {
+    "id": "volt",
+    "name": "Volt",
+    "action": "뒤공중돌기",
+    "web": {
+      "shapes": {
+        "file": "assets/volt-poses.bin",
+        "size": 5999696,
+        "wire": 2126323
+      },
+      "body": {
+        "file": "assets/volt-mesh.bin",
+        "size": 3886672,
+        "wire": 2497147
+      },
+      "images": [
+        {
+          "file": "assets/ca4df481a40ecd-2048.jpg",
+          "wire": 1145713
+        }
+      ]
+    }
+  },
+  {
+    "id": "vesper",
+    "name": "Vesper",
+    "action": "아다지오",
+    "web": {
+      "shapes": {
+        "file": "assets/vesper-poses.bin",
+        "size": 6997944,
+        "wire": 2256679
+      },
+      "body": {
+        "file": "assets/vesper-mesh.bin",
+        "size": 4741080,
+        "wire": 2335662
+      },
+      "images": [
+        {
+          "file": "assets/bf9443a684acf2-2048.jpg",
+          "wire": 892528
+        }
+      ]
+    }
+  },
+  {
+    "id": "pirouette",
+    "name": "Vesper",
+    "action": "피루엣",
+    "web": {
+      "shapes": {
+        "file": "assets/pirouette-poses.bin",
+        "size": 8049012,
+        "wire": 2555976
+      },
+      "body": {
+        "file": "assets/pirouette-mesh.bin",
+        "size": 4746948,
+        "wire": 2343646
+      },
+      "images": [
+        {
+          "file": "assets/bf9443a684acf2-2048.jpg",
+          "wire": 892528
+        }
+      ]
+    }
+  },
+  {
+    "id": "float",
+    "name": "Volt",
+    "action": "부유",
+    "web": {
+      "shapes": {
+        "file": "assets/float-poses.bin",
+        "size": 7731732,
+        "wire": 2667902
+      },
+      "body": {
+        "file": "assets/float-mesh.bin",
+        "size": 3900356,
+        "wire": 2492616
+      },
+      "images": [
+        {
+          "file": "assets/ca4df481a40ecd-2048.jpg",
+          "wire": 1145713
+        }
+      ]
+    }
+  },
+  {
+    "id": "felt",
+    "name": "Felt",
+    "action": "잽·스트레이트",
+    "web": {
+      "shapes": {
+        "file": "assets/felt-poses.bin",
+        "size": 1972188,
+        "wire": 792377
+      },
+      "body": {
+        "file": "assets/felt-mesh.bin",
+        "size": 3161724,
+        "wire": 1946181
+      },
+      "images": [
+        {
+          "file": "assets/3c602a3672dab0-2048.jpg",
+          "wire": 1431504
+        }
+      ]
+    }
+  },
+  {
+    "id": "sorrel-pounce",
+    "name": "Sorrel",
+    "action": "덮치기",
+    "web": {
+      "shapes": {
+        "file": "assets/sorrel-pounce-poses.bin",
+        "size": 3499624,
+        "wire": 1464888
+      },
+      "body": {
+        "file": "assets/sorrel-pounce-mesh.bin",
+        "size": 3426992,
+        "wire": 2245842
+      },
+      "images": [
+        {
+          "file": "assets/e7a2329d07075b-2048.jpg",
+          "wire": 1087606
+        }
+      ]
+    }
+  },
+  {
+    "id": "sorrel-invitation",
+    "name": "Sorrel",
+    "action": "놀이 인사",
+    "web": {
+      "shapes": {
+        "file": "assets/sorrel-invitation-poses.bin",
+        "size": 3895380,
+        "wire": 1766921
+      },
+      "body": {
+        "file": "assets/sorrel-invitation-mesh.bin",
+        "size": 3426996,
+        "wire": 2247565
+      },
+      "images": [
+        {
+          "file": "assets/e7a2329d07075b-2048.jpg",
+          "wire": 1087606
+        }
+      ]
+    }
+  },
+  {
+    "id": "rise",
+    "name": "Toki",
+    "action": "일어서기",
+    "web": {
+      "body": {
+        "file": "assets/rise-mesh.bin",
+        "size": 5521804,
+        "wire": 1848901
+      },
+      "images": []
+    }
+  },
+  {
+    "id": "arc",
+    "name": "Toki",
+    "action": "호",
+    "web": {
+      "body": {
+        "file": "assets/arc-mesh.bin",
+        "size": 5472140,
+        "wire": 1825454
+      },
+      "images": []
+    }
+  },
+  {
+    "id": "fan",
+    "name": "Toki",
+    "action": "부채",
+    "web": {
+      "body": {
+        "file": "assets/fan-mesh.bin",
+        "size": 5475960,
+        "wire": 1820534
+      },
+      "images": []
+    }
+  },
+  {
+    "id": "fold",
+    "name": "Toki",
+    "action": "날개접기",
+    "web": {
+      "body": {
+        "file": "assets/fold-mesh.bin",
+        "size": 5468316,
+        "wire": 1813201
+      },
+      "images": []
+    }
+  },
+  {
+    "id": "sweep",
+    "name": "Toki",
+    "action": "쓸기",
+    "web": {
+      "body": {
+        "file": "assets/sweep-mesh.bin",
+        "size": 5468316,
+        "wire": 1814040
+      },
+      "images": []
+    }
+  },
+  {
+    "id": "star",
+    "name": "Star",
+    "action": "승리",
+    "web": {
+      "shapes": {
+        "file": "assets/star-poses.bin",
+        "size": 4789332,
+        "wire": 1725676
+      },
+      "body": {
+        "file": "assets/star-mesh.bin",
+        "size": 5277048,
+        "wire": 2959883
+      },
+      "images": [
+        {
+          "file": "assets/556af903e1a1ec-2048.jpg",
+          "wire": 1709819
+        },
+        {
+          "file": "assets/623758ec37f4bb-1536.jpg",
+          "wire": 472742
+        },
+        {
+          "file": "assets/b7dee27a7ad734-1536.jpg",
+          "wire": 836633
+        }
+      ]
+    }
+  },
+  {
+    "id": "dive",
+    "name": "Haze",
+    "action": "급강하",
+    "web": {
+      "shapes": {
+        "file": "assets/dive-poses.bin",
+        "size": 9015772,
+        "wire": 3953225
+      },
+      "body": {
+        "file": "assets/dive-mesh.bin",
+        "size": 9557400,
+        "wire": 5117433
+      },
+      "images": [
+        {
+          "file": "assets/def33065e2cc04-2048.jpg",
+          "wire": 1457025
+        },
+        {
+          "file": "assets/a3a77595be18b6-1536.jpg",
+          "wire": 507953
+        },
+        {
+          "file": "assets/2649955ba4c4ea-1536.jpg",
+          "wire": 502036
+        }
+      ]
+    }
+  },
+  {
+    "id": "drift-vault",
+    "name": "Drift",
+    "action": "넘기",
+    "web": {
+      "body": {
+        "file": "assets/drift-vault-mesh.bin",
+        "size": 11060364,
+        "wire": 6295797
+      },
+      "images": [
+        {
+          "file": "assets/a3e1d4ac3faa99-1536.jpg",
+          "wire": 820886
+        },
+        {
+          "file": "assets/eb301d8f815139-2048.jpg",
+          "wire": 2094187
+        },
+        {
+          "file": "assets/134ca1240a4bea-1536.jpg",
+          "wire": 497749
+        }
+      ]
+    }
+  }
+]

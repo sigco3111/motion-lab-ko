@@ -1,0 +1,432 @@
+{
+  "project": "blendi/motion-lab",
+  "version": "1.0.0",
+  "channel": "private",
+  "files": "dist",
+  "recipe": {
+    "mode": "browser",
+    "block": {
+      "controls": [
+        {
+          "id": "take",
+          "label": "Performance",
+          "type": "choice",
+          "options": [
+            {
+              "value": "sirocco-fire",
+              "label": "Sirocco · 화염",
+              "image": "inspector/assets/sirocco-fire.jpg",
+              "group": "용과 기사"
+            },
+            {
+              "value": "sirocco-launch",
+              "label": "Sirocco · 도약",
+              "image": "inspector/assets/sirocco-launch.jpg",
+              "group": "용과 기사"
+            },
+            {
+              "value": "vigil-toll",
+              "label": "Vigil · 종울림",
+              "image": "inspector/assets/vigil-toll.jpg",
+              "group": "용과 기사"
+            },
+            {
+              "value": "vigil-eclipse",
+              "label": "Vigil · 월식",
+              "image": "inspector/assets/vigil-eclipse.jpg",
+              "group": "용과 기사"
+            },
+            {
+              "value": "vigil-requiem",
+              "label": "Vigil · 진혼곡",
+              "image": "inspector/assets/vigil-requiem.jpg",
+              "group": "용과 기사"
+            },
+            {
+              "value": "storm",
+              "label": "Haze · 폭풍",
+              "image": "inspector/assets/storm.jpg",
+              "group": "격투가"
+            },
+            {
+              "value": "lotus",
+              "label": "Haze · 연꽃",
+              "image": "inspector/assets/lotus.jpg",
+              "group": "격투가"
+            },
+            {
+              "value": "twist",
+              "label": "Haze · 비틀기",
+              "image": "inspector/assets/twist.jpg",
+              "group": "격투가"
+            },
+            {
+              "value": "vault",
+              "label": "Haze · 넘기",
+              "image": "inspector/assets/vault.jpg",
+              "group": "격투가"
+            },
+            {
+              "value": "bank",
+              "label": "Haze · 선회",
+              "image": "inspector/assets/bank.jpg",
+              "group": "격투가"
+            },
+            {
+              "value": "dawn",
+              "label": "Haze · 새벽",
+              "image": "inspector/assets/dawn.jpg",
+              "group": "격투가"
+            },
+            {
+              "value": "seal",
+              "label": "Haze · 봉인",
+              "image": "inspector/assets/seal.jpg",
+              "group": "격투가"
+            },
+            {
+              "value": "ash",
+              "label": "Ash · 회전차기",
+              "image": "inspector/assets/ash.jpg",
+              "group": "격투가"
+            },
+            {
+              "value": "slip",
+              "label": "Ash · 흘리기",
+              "image": "inspector/assets/slip.jpg",
+              "group": "격투가"
+            },
+            {
+              "value": "mira",
+              "label": "Mira · 높이차기",
+              "image": "inspector/assets/mira.jpg",
+              "group": "격투가"
+            },
+            {
+              "value": "anvil",
+              "label": "Mira · 모루",
+              "image": "inspector/assets/anvil.jpg",
+              "group": "격투가"
+            },
+            {
+              "value": "combo",
+              "label": "Mira · 연속기",
+              "image": "inspector/assets/combo.jpg",
+              "group": "격투가"
+            },
+            {
+              "value": "cyclone",
+              "label": "Volt · 회오리",
+              "image": "inspector/assets/cyclone.jpg",
+              "group": "격투가"
+            },
+            {
+              "value": "votive-crescent",
+              "label": "Votive · 초승달",
+              "image": "inspector/assets/votive-crescent.jpg",
+              "group": "Creatures"
+            },
+            {
+              "value": "altai-leap",
+              "label": "Altai · 뛰어오르기",
+              "image": "inspector/assets/altai-leap.jpg",
+              "group": "Creatures"
+            },
+            {
+              "value": "altai-prowl",
+              "label": "Altai · 어슬렁",
+              "image": "inspector/assets/altai-prowl.jpg",
+              "group": "Creatures"
+            },
+            {
+              "value": "caldera-bellow",
+              "label": "Caldera · 포효",
+              "image": "inspector/assets/caldera-bellow.jpg",
+              "group": "Creatures"
+            },
+            {
+              "value": "caldera-prowl",
+              "label": "Caldera · 어슬렁",
+              "image": "inspector/assets/caldera-prowl.jpg",
+              "group": "Creatures"
+            },
+            {
+              "value": "nocturne",
+              "label": "Nocturne · 덮치기",
+              "image": "inspector/assets/nocturne.jpg",
+              "group": "Creatures"
+            },
+            {
+              "value": "widow",
+              "label": "The Bell Widow · 종울림",
+              "image": "inspector/assets/widow.jpg",
+              "group": "Creatures"
+            },
+            {
+              "value": "volt",
+              "label": "Volt · 뒤공중돌기",
+              "image": "inspector/assets/volt.jpg",
+              "group": "리그 스터디"
+            },
+            {
+              "value": "vesper",
+              "label": "Vesper · 아다지오",
+              "image": "inspector/assets/vesper.jpg",
+              "group": "리그 스터디"
+            },
+            {
+              "value": "pirouette",
+              "label": "Vesper · 피루엣",
+              "image": "inspector/assets/pirouette.jpg",
+              "group": "리그 스터디"
+            },
+            {
+              "value": "float",
+              "label": "Volt · 부유",
+              "image": "inspector/assets/float.jpg",
+              "group": "리그 스터디"
+            },
+            {
+              "value": "felt",
+              "label": "Felt · 잽·스트레이트",
+              "image": "inspector/assets/felt.jpg",
+              "group": "리그 스터디"
+            },
+            {
+              "value": "sorrel-pounce",
+              "label": "Sorrel · 덮치기",
+              "image": "inspector/assets/sorrel-pounce.jpg",
+              "group": "리그 스터디"
+            },
+            {
+              "value": "sorrel-invitation",
+              "label": "Sorrel · 놀이 인사",
+              "image": "inspector/assets/sorrel-invitation.jpg",
+              "group": "리그 스터디"
+            },
+            {
+              "value": "rise",
+              "label": "Toki · 일어서기",
+              "image": "inspector/assets/rise.jpg",
+              "group": "리그 스터디"
+            },
+            {
+              "value": "arc",
+              "label": "Toki · 호",
+              "image": "inspector/assets/arc.jpg",
+              "group": "리그 스터디"
+            },
+            {
+              "value": "fan",
+              "label": "Toki · 부채",
+              "image": "inspector/assets/fan.jpg",
+              "group": "리그 스터디"
+            },
+            {
+              "value": "fold",
+              "label": "Toki · 날개접기",
+              "image": "inspector/assets/fold.jpg",
+              "group": "리그 스터디"
+            },
+            {
+              "value": "sweep",
+              "label": "Toki · 쓸기",
+              "image": "inspector/assets/sweep.jpg",
+              "group": "리그 스터디"
+            },
+            {
+              "value": "star",
+              "label": "Star · 승리",
+              "image": "inspector/assets/star.jpg",
+              "group": "리그 스터디"
+            },
+            {
+              "value": "dive",
+              "label": "Haze · 급강하",
+              "image": "inspector/assets/dive.jpg",
+              "group": "리그 스터디"
+            },
+            {
+              "value": "drift-vault",
+              "label": "Drift · 넘기",
+              "image": "inspector/assets/drift-vault.jpg",
+              "group": "리그 스터디"
+            }
+          ],
+          "default": "sirocco-fire",
+          "essential": true,
+          "hint": "비교할 동작을 고르세요. 게임 동작 25개는 아레나 조작이 있고, 리그 스터디는 3D로 재생됩니다."
+        },
+        {
+          "id": "view",
+          "label": "View",
+          "type": "choice",
+          "options": [
+            {
+              "value": "split",
+              "label": "나란히"
+            },
+            {
+              "value": "solo",
+              "label": "3D"
+            },
+            {
+              "value": "play",
+              "label": "플레이"
+            },
+            {
+              "value": "ghost",
+              "label": "겹치기"
+            },
+            {
+              "value": "wipe",
+              "label": "와이프"
+            },
+            {
+              "value": "difference",
+              "label": "차이"
+            }
+          ],
+          "default": "split",
+          "essential": true,
+          "hint": "리그를 끌어 회전하세요. 더블클릭하면 초기화됩니다. 플레이는 게임 동작이면 아레나를 열고, 리그 스터디면 3D로 재생합니다."
+        },
+        {
+          "id": "bones",
+          "label": "골격",
+          "type": "toggle",
+          "default": false,
+          "essential": true,
+          "hint": "움직이는 메시에서 관절을 확인합니다."
+        },
+        {
+          "id": "paused",
+          "label": "일시정지",
+          "type": "toggle",
+          "default": false,
+          "essential": true,
+          "hint": "어느 화면이든 멈출 수 있고, 모델은 계속 회전시킬 수 있습니다."
+        },
+        {
+          "id": "frame",
+          "label": "프레임",
+          "type": "number",
+          "default": 45,
+          "min": 0,
+          "max": 192,
+          "step": 1,
+          "essential": true,
+          "hint": "매칭 테이크를 24fps로 훑습니다. 짧은 테이크는 마지막 프레임에서 멈춥니다. 아레나에서 훑으면 비교 화면으로 돌아옵니다."
+        },
+        {
+          "id": "angle",
+          "label": "원본 카메라",
+          "type": "choice",
+          "default": "first",
+          "options": [
+            {
+              "value": "first",
+              "label": "첫 번째"
+            },
+            {
+              "value": "second",
+              "label": "두 번째"
+            },
+            {
+              "value": "both",
+              "label": "둘 다"
+            }
+          ],
+          "hint": "테이크 11개에는 같은 자세를 찍은 두 시점이 있습니다. 나머지는 카메라가 하나입니다. 3D 모델을 끌어 어느 각도에서든 확인하세요."
+        },
+        {
+          "id": "speed",
+          "label": "재생 속도",
+          "type": "choice",
+          "default": "1",
+          "options": [
+            {
+              "value": "1",
+              "label": "1×"
+            },
+            {
+              "value": "0.5",
+              "label": "½×"
+            },
+            {
+              "value": "0.25",
+              "label": "¼×"
+            }
+          ],
+          "hint": "매칭 영상과 리그를 함께 재생하는 속도입니다. 게임 동작은 자체 타이밍을 씁니다."
+        }
+      ],
+      "presets": [
+        {
+          "id": "wings",
+          "label": "날개 골격",
+          "values": {
+            "take": "sirocco-fire",
+            "view": "split",
+            "frame": 78,
+            "bones": true,
+            "paused": true,
+            "angle": "first",
+            "speed": "1"
+          }
+        },
+        {
+          "id": "hand",
+          "label": "손가락 동작",
+          "values": {
+            "take": "star",
+            "view": "split",
+            "frame": 18,
+            "bones": true,
+            "paused": false,
+            "angle": "first",
+            "speed": "0.5"
+          }
+        },
+        {
+          "id": "spider",
+          "label": "거미 점프",
+          "values": {
+            "take": "nocturne",
+            "view": "split",
+            "frame": 25,
+            "bones": true,
+            "paused": false,
+            "angle": "first",
+            "speed": "1"
+          }
+        },
+        {
+          "id": "wall",
+          "label": "벽 반동 공중제비",
+          "values": {
+            "take": "bank",
+            "view": "play",
+            "frame": 24,
+            "bones": false,
+            "paused": false,
+            "angle": "first",
+            "speed": "1"
+          }
+        }
+      ],
+      "triggers": [
+        {
+          "id": "replay",
+          "label": "동작 다시 보기",
+          "hint": "원본과 매칭 영상을 다시 재생하거나 아레나에서 동작을 반복합니다."
+        },
+        {
+          "id": "reset",
+          "label": "카메라 초기화",
+          "hint": "일치 시점으로 되돌리거나 플레이어를 시작 지점으로 옮깁니다."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<title>Skyhook • Mira’s sparring deck</title>
+<link rel="stylesheet" href="main.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Ccircle cx='24' cy='24' r='22' fill='%23152331'/%3E%3Cpath fill='%23f6bf63' d='M24 3l4 15 15-5-12 11 10 12-14-6-3 15-4-15-14 6 11-12L4 13l16 5z'/%3E%3C/svg%3E">
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0" aria-hidden="true"><defs>
+<symbol id="crest" viewBox="0 0 76 54"><path fill="currentColor" d="M38 0l3 19h-6zM20 6l12 13-4 2zm36 0L44 19l4 2zM6 14l19 9-3 4zm64 0L51 23l3 4zM0 22q7 5 20 7l9 1a9 9 0 0 1 18 0l9-1q12-2 20-7-2 7-13 10l-14 3-7 6-4 13-4-13-7-6-14-3Q2 30 0 22zm38 11-4 2 4 5 4-5zM8 33l17 4 6 7-14-5zm60 0-17 4-6 7 14-5z" fill-rule="evenodd"/></symbol>
+<symbol id="soundOff" viewBox="0 0 24 24"><path d="M11 4 5.5 9H2v6h3.5l5.5 5zM16 9l6 6m0-6-6 6"/></symbol>
+<symbol id="soundOn" viewBox="0 0 24 24"><path d="M11 4 5.5 9H2v6h3.5l5.5 5zM15.5 8.5q4 3.5 0 7M18.5 5q7 7 0 14"/></symbol>
+<symbol id="crosshair" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2"/><path d="M12 1v5m11 6h-5m-6 11v-5M1 12h5"/></symbol>
+<symbol id="x" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+<symbol id="bones" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2.1"/><path d="M12 6.3v8.2M6.5 20.5 12 14.5l5.5 6M3 13l4-4 5 1 5-1 4 4"/><circle cx="12" cy="10" r="1.5"/></symbol>
+<symbol id="still" viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="3.5"/></symbol>
+<symbol id="proceed" viewBox="0 0 24 24"><path d="M6 4 19 12 6 20Z" fill="currentColor"/></symbol>
+<symbol id="question" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M8.8 9a3.3 3.3 0 1 1 4.7 2.8Q12 12.6 12 14.1M12 17v.15"/></symbol>
+<symbol id="full" viewBox="0 0 24 24"><path d="M3 9V4h5m8 0h5v5M3 15v5h5m8 0h5v-5"/></symbol>
+<symbol id="restart" viewBox="0 0 24 24"><path d="M4 11a8.1 8.1 0 1 1 2 7M4 4v7h7"/></symbol>
+</defs></svg>
+<main id="game">
+<canvas id="board" tabindex="0" aria-label="Mira’s sparring deck. Move with WASD. J to box, K for a high kick, L for a spinning kick. Press question mark for controls."></canvas>
+<div id="hud">
+<header>
+<div class="mark"><svg class="sun" viewBox="0 0 76 54"><use href="#crest"/></svg><div><h1>Skyhook</h1><span id="location">Sparring deck</span></div><button id="switcher" title="Change character or course (C)" aria-haspopup="dialog"><span>Mira</span><svg viewBox="0 0 20 20"><path d="M5 8l5 5 5-5"/></svg></button></div>
+<div class="tools">
+<button id="aim" title="Face the target (Q)" aria-label="Face the target" aria-pressed="true"><svg><use href="#crosshair"/></svg></button>
+<button id="rigMode" title="Show the rig (X)" aria-label="Show the rig" aria-pressed="false"><svg><use href="#bones"/></svg></button>
+<button id="hold" title="Freeze and orbit (Z)" aria-label="Freeze and orbit" aria-pressed="false"><svg><use href="#still"/></svg></button>
+<button id="sound" title="Sound (M)" aria-label="Sound" aria-pressed="false"><svg><use href="#soundOff"/></svg></button>
+<button id="restartBtn" title="Reset (R)" aria-label="Reset"><svg><use href="#restart"/></svg></button>
+<button id="show" title="Controls (?)" aria-label="Controls"><svg><use href="#question"/></svg></button>
+<button id="fullscreen" title="Fullscreen (F)" aria-label="Fullscreen"><svg><use href="#full"/></svg></button>
+</div>
+</header>
+<div id="readout" aria-live="polite"></div>
+<div id="hit"><b></b><span></span></div>
+<div hidden id="clock"><b>0 m</b><span>0.00 s</span></div>
+<div id="slow">¼ speed</div>
+<div class="movePad" id="stick"><i></i></div>
+<nav id="actions">
+<span class="hudgroup move"><kbd>WASD</kbd> Move</span><span class="hudgroup move"><kbd>Shift</kbd> Run</span>
+<b class="rule"></b>
+<button data-action="jab"><kbd>J</kbd>Box</button>
+<button data-action="kick"><kbd>K</kbd>High kick</button>
+<button data-action="spin"><kbd>L</kbd>Spin</button>
+<button data-action="dodge"><kbd>Space</kbd>Dash</button>
+</nav>
+</div>
+<dialog id="selectActor" aria-labelledby="chooseTitle">
+<div class="bar"><span id="chooseTitle">Choose a character</span><button id="closeChooser" aria-label="Close"><svg><use href="#x"/></svg></button></div>
+<div class="routes" id="routes"><button id="train">Sparring deck</button><button id="race">Windway <small>90 m</small></button></div>
+<div id="portraits"></div>
+<p class="tip">Select with the number keys or click a portrait. Each creature has its own habitat.</p>
+</dialog>
+<dialog id="help">
+<div class="bar"><span><svg class="sun" viewBox="0 0 76 54"><use href="#crest"/></svg> Training controls</span><button id="hide" aria-label="Close"><svg><use href="#x"/></svg></button></div>
+<p>Get within reach of the pads. Time your strikes to build a streak. You can orbit the camera during any move.</p>
+<div class="keys">
+<dl>
+<div><dt>Move</dt><dd>WASD <i>or</i> arrows</dd></div>
+<div><dt>Run</dt><dd>Shift</dd></div>
+<div><dt>Quickstep</dt><dd>Space</dd></div>
+<div><dt>Jab, cross, finisher</dt><dd>J × 3</dd></div>
+<div><dt>Side kick</dt><dd>K</dd></div>
+<div><dt>Spinning kick</dt><dd>L</dd></div>
+<div><dt>Face target</dt><dd>Q</dd></div>
+</dl>
+<dl>
+<div><dt>Orbit / zoom</dt><dd>Drag / scroll</dd></div>
+<div><dt>Reveal skeleton</dt><dd>X</dd></div>
+<div><dt>Freeze and orbit</dt><dd>Z</dd></div>
+<div><dt>Slow motion</dt><dd>T</dd></div>
+<div><dt>Reset</dt><dd>R</dd></div>
+<div><dt>Hide interface</dt><dd>H</dd></div>
+<div><dt>Sound</dt><dd>M</dd></div>
+<div><dt>Fullscreen</dt><dd>F</dd></div>
+<div><dt>Pause / resume</dt><dd>Esc</dd></div>
+</dl>
+</div>
+<div class="settings">
+<label>Framing <select id="camera"><option value="duel">Sparring</option><option value="chase">Follow Mira</option><option value="free">Wide</option></select></label>
+<label>Quality <select id="quality"><option value="auto">Adaptive</option><option value="high">High</option><option value="low">Light</option></select></label>
+</div>
+<div class="settings checks">
+<label><input type="checkbox" id="dummy" checked> Sparring target</label>
+<label><input type="checkbox" id="vfx" checked> Hit effects</label>
+</div>
+<button id="resume">Return to deck</button>
+</dialog>
+<div id="loading"><svg class="sun" viewBox="0 0 76 54"><use href="#crest"/></svg><h1>Skyhook</h1><div id="meter"><i></i></div><small>Opening the deck</small></div>
+</main>
+<script src="cargo.js"></script><script src="skyhook.js"></script>
+</body>
+</html>

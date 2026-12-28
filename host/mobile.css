@@ -1,0 +1,22 @@
+/* Keep dual-view controls and the timeline within compact viewports. */
+@media(max-width:354px){
+ body:not(.stage-only) #angles button{min-width:27px;padding-inline:4px}
+ body:not(.stage-only) .context{gap:3px}
+ body:not(.stage-only) .refTools{gap:3px}
+ body:not(.stage-only) .role{font-size:11px}
+}
+@media(max-height:540px) and (min-width:731px){
+ #seek::-webkit-slider-thumb{height:38px}
+ #seek::-moz-range-thumb{height:38px}
+}
+/* On narrow screens the context bar gives way to the camera tools. */
+@media(max-width:730px),(max-aspect-ratio:9/10){
+  body:not(.stage-only)[data-mode=split] .pane:after{
+    position:absolute; display:block; top:7px; left:7px; padding:4px 7px;
+    border-radius:5px; font-size:11px; font-weight:620; line-height:1.08;
+    color:#fff; background:#0d1015b8; pointer-events:none; z-index:3;
+    letter-spacing:.012em
+  }
+  body:not(.stage-only)[data-mode=split] #videoPane:after{content:"AI video"}
+  body:not(.stage-only)[data-mode=split] #modelPane:after{content:"Live 3D";color:#96f8d3}
+}
