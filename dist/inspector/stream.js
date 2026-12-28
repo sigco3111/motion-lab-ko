@@ -19,7 +19,7 @@ const MotionWeb=(()=>{
       if(total>Math.max(spec.wire,spec.size))fail('Model stream has an unexpected length.')
       blocks.push(value)
       load.completed+=value.byteLength
-      load.tell('Opening '+load.name,Math.min(.75,.04+.71*load.completed/load.wire))
+      load.tell(load.name+' 여는 중',Math.min(.75,.04+.71*load.completed/load.wire))
     }
     const raw=blocks[0]
     const decoded=total===spec.size&&!(raw?.[0]===31&&raw[1]===139)
@@ -149,7 +149,7 @@ const MotionWeb=(()=>{
       wire:spec.body.wire+(spec.shapes?.wire||0)+(spec.coat?.wire||0),
       tell(label,value){if(current())window.MotionBridge?.progress(label,value)}
     }
-    task.tell('Opening '+clip.name,.02)
+    task.tell(clip.name+' 여는 중',.02)
     try{
       const [data,poses]=await Promise.all([bytes(spec.body,task),spec.shapes?bytes(spec.shapes,task):null])
       if(!current())fail('Take changed.')
