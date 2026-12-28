@@ -117,7 +117,7 @@
    waiting=state.take
    loading=true
    watch()
-   wait(.02,'Loading motion')
+   wait(.02,'모션 불러오는 중')
    seek=state.paused?state.frame:null
    apply('take',state.take)
    apply('angle',angleIndex())
@@ -140,7 +140,7 @@
      }
      if(!handshake){renderMode(state.view);return}
      waiting=value;loading=true;watch()
-     wait(.02,'Loading motion')
+     wait(.02,'모션 불러오는 중')
      seek=null
      apply('take',value)
      apply('angle',angleIndex())
@@ -252,7 +252,7 @@
    const msg=e.data
    if(msg.type==='error')return fail(msg.message)
    if(msg.type==='progress'){
-     if(loading){watch();wait(Math.max(0,Math.min(1,msg.value)),msg.label||'Loading')}
+     if(loading){watch();wait(Math.max(0,Math.min(1,msg.value)),msg.label||'불러오는 중')}
      return
    }
    if(msg.type==='ready'&&!handshake){

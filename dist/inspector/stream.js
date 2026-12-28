@@ -14,7 +14,7 @@ const MotionWeb=(()=>{
     for(;;){
       const {value,done}=await stream.read()
       if(done)break
-      if(!load.current()){load.abort.abort();fail('Take changed.')}
+      if(!load.current()){load.abort.abort();fail('테이크가 바뀌었습니다.')}
       total+=value.byteLength
       if(total>Math.max(spec.wire,spec.size))fail('Model stream has an unexpected length.')
       blocks.push(value)
@@ -34,7 +34,7 @@ const MotionWeb=(()=>{
     for(;;){
       const {done,value}=await decoder.read()
       if(done)break
-      if(!load.current()){await decoder.cancel();fail('Take changed.')}
+      if(!load.current()){await decoder.cancel();fail('테이크가 바뀌었습니다.')}
       if(offset+value.byteLength>output.byteLength)fail('Model size is incorrect.')
       output.set(value,offset)
       offset+=value.byteLength
@@ -152,17 +152,17 @@ const MotionWeb=(()=>{
     task.tell(clip.name+' 여는 중',.02)
     try{
       const [data,poses]=await Promise.all([bytes(spec.body,task),spec.shapes?bytes(spec.shapes,task):null])
-      if(!current())fail('Take changed.')
-      task.tell('Binding '+clip.name,.79)
+      if(!current())fail('테이크가 바뀌었습니다.')
+      task.tell(clip.name+' 리그 연결 중',.79)
       const targets=poses?decode(poses):null
-      task.tell('Lighting '+clip.name,.88)
+      task.tell(clip.name+' 조명 맞추는 중',.88)
       return {data,targets}
     }catch(e){task.abort.abort();throw e}
   }
   async function guides(cfg,current){
     const task=active
     const data=await bytes(cfg.web,task)
-    if(!current())fail('Take changed.')
+    if(!current())fail('테이크가 바뀌었습니다.')
     return coat(data,cfg)
   }
   return {load,guides}
